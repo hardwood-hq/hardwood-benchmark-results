@@ -1830,9 +1830,59 @@
       "status": "improvement",
       "test": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202",
       "version": "1.1.0-main3d331ab-SNAPSHOT"
+    },
+    {
+      "before_commit": "5f5b27b66cdaf7ee68e7461b3828b16bffbfc1c5",
+      "before_version": "1.1.0-main5f5b27b-SNAPSHOT",
+      "benchmark": "S3ScanBenchmark",
+      "commit": "5f3b1911517c531426c14fac20fa49e16aa444ab",
+      "contender": "hardwoodRemoteBesideWideRemote",
+      "epoch": "e2acc55cd6201",
+      "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodRemoteBesideWideRemote@e2acc55cd6201.csv",
+      "found": "2026-11-29",
+      "id": "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@e2acc55cd6201@md02f92f9f202@improvement@5f3b19115",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "cpu_ms": {
+          "after": 705.111111,
+          "before": 879.0,
+          "percent": -19.78,
+          "pvalue": 3.8e-05
+        }
+      },
+      "script": "s3",
+      "status": "improvement",
+      "test": "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@e2acc55cd6201@md02f92f9f202",
+      "version": "1.1.0-main5f3b191-SNAPSHOT"
+    },
+    {
+      "before_commit": "25e397dd44b5652ea25c9927f61728c374c78c4f",
+      "before_version": "1.1.0-main25e397d-SNAPSHOT",
+      "benchmark": "TimeWindowBenchmark",
+      "commit": "3d331abd669aedfe8d80ddd18f8a719e08476599",
+      "contender": "hardwoodRowFiltered[last25pct]",
+      "epoch": "e8328799634e7",
+      "file": "series/md02f92f9f202/TimeWindowBenchmark/hardwoodRowFiltered[last25pct]@e8328799634e7.csv",
+      "found": "2026-11-29",
+      "id": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202@improvement@3d331abd6",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "alloc_bytes": {
+          "after": 23084250.0,
+          "before": 24641050.0,
+          "percent": -6.32,
+          "pvalue": 0.000802
+        }
+      },
+      "script": "window",
+      "status": "improvement",
+      "test": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202",
+      "version": "1.1.0-main3d331ab-SNAPSHOT"
     }
   ],
-  "generated": "2026-11-28T09:10:24Z",
+  "generated": "2026-11-29T02:47:45Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
@@ -1942,6 +1992,110 @@
         }
       ],
       "version": "1.1.0-main7dcb71f-SNAPSHOT"
+    },
+    {
+      "changes": {
+        "improvement": 2
+      },
+      "commit": "481625169d9abe9987cc1017207d2bdcc7ad70e4",
+      "date": "2026-11-29",
+      "minutes": 46,
+      "points": [
+        {
+          "benchmark": "S3ScanBenchmark",
+          "contender": "hardwoodRemoteBesideWideRemote",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "improvement"
+        },
+        {
+          "benchmark": "TimeWindowBenchmark",
+          "contender": "hardwoodRowFiltered[last25pct]",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "improvement"
+        }
+      ],
+      "report": "reports/2026-11-29.md",
+      "run": "2026-11-29T03:01:26+0100",
+      "scripts": [
+        {
+          "gate_s": 0,
+          "measure_s": 459,
+          "script": "filter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 104,
+          "script": "bloom"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 106,
+          "script": "window"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 125,
+          "script": "dictfilter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 234,
+          "script": "1brc"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 118,
+          "script": "binary"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 79,
+          "script": "nested"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 131,
+          "script": "nested-columns"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 371,
+          "script": "flat"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 146,
+          "script": "narrow"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 71,
+          "script": "wide"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 99,
+          "script": "fixedlist"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 72,
+          "script": "write"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 278,
+          "script": "encodings"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 361,
+          "script": "s3"
+        }
+      ],
+      "version": "1.1.0-main4816251-SNAPSHOT"
     }
   ],
   "releases": [
@@ -2188,7 +2342,7 @@
       "file": "series/md02f92f9f202/NestedColumnScanBenchmark/hardwoodColumnReaders@ead3988f9a241.csv",
       "machine": "md02f92f9f202",
       "script": "nested-columns",
-      "unsettled": null
+      "unsettled": "series/md02f92f9f202/NestedColumnScanBenchmark/hardwoodColumnReaders@ead3988f9a241.unsettled.csv"
     },
     {
       "benchmark": "NestedScanBenchmark",

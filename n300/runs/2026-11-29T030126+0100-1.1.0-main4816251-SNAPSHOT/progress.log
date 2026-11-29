@@ -1,0 +1,31 @@
+gate filter: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  filter  exit 0  459s
+gate bloom: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  bloom  exit 0  104s
+gate window: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  window  exit 0  106s
+gate dictfilter: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  dictfilter  exit 0  125s
+gate 1brc: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  1brc  exit 0  234s
+gate binary: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  binary  exit 0  118s
+gate nested: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  nested  exit 0  79s
+gate nested-columns: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  nested-columns  exit 0  131s
+gate flat: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  flat  exit 0  371s
+gate narrow: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  wide  exit 0  71s
+gate fixedlist: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  write  exit 0  72s
+gate encodings: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  encodings  exit 0  278s
+gate s3: passed before for these sources (1.1.0-main98097e6-SNAPSHOT 2026-11-27)
+round 1/1  1.1.0-main4816251-SNAPSHOT  s3  exit 0  361s
+total 2755s

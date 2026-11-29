@@ -1829,5 +1829,55 @@
     "status": "improvement",
     "test": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202",
     "version": "1.1.0-main3d331ab-SNAPSHOT"
+  },
+  {
+    "before_commit": "5f5b27b66cdaf7ee68e7461b3828b16bffbfc1c5",
+    "before_version": "1.1.0-main5f5b27b-SNAPSHOT",
+    "benchmark": "S3ScanBenchmark",
+    "commit": "5f3b1911517c531426c14fac20fa49e16aa444ab",
+    "contender": "hardwoodRemoteBesideWideRemote",
+    "epoch": "e2acc55cd6201",
+    "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodRemoteBesideWideRemote@e2acc55cd6201.csv",
+    "found": "2026-11-29",
+    "id": "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@e2acc55cd6201@md02f92f9f202@improvement@5f3b19115",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "cpu_ms": {
+        "after": 705.111111,
+        "before": 879.0,
+        "percent": -19.78,
+        "pvalue": 3.8e-05
+      }
+    },
+    "script": "s3",
+    "status": "improvement",
+    "test": "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@e2acc55cd6201@md02f92f9f202",
+    "version": "1.1.0-main5f3b191-SNAPSHOT"
+  },
+  {
+    "before_commit": "25e397dd44b5652ea25c9927f61728c374c78c4f",
+    "before_version": "1.1.0-main25e397d-SNAPSHOT",
+    "benchmark": "TimeWindowBenchmark",
+    "commit": "3d331abd669aedfe8d80ddd18f8a719e08476599",
+    "contender": "hardwoodRowFiltered[last25pct]",
+    "epoch": "e8328799634e7",
+    "file": "series/md02f92f9f202/TimeWindowBenchmark/hardwoodRowFiltered[last25pct]@e8328799634e7.csv",
+    "found": "2026-11-29",
+    "id": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202@improvement@3d331abd6",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "alloc_bytes": {
+        "after": 23084250.0,
+        "before": 24641050.0,
+        "percent": -6.32,
+        "pvalue": 0.000802
+      }
+    },
+    "script": "window",
+    "status": "improvement",
+    "test": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202",
+    "version": "1.1.0-main3d331ab-SNAPSHOT"
   }
 ]

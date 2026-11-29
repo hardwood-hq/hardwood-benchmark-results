@@ -1,0 +1,2 @@
+time,commit,version,run,schema,verdict,wall_ms,wall_spread_pct,wall_forks_ms,cpu_ms,jit_ms,gc_ms,alloc_bytes,live_bytes,caller_ms
+2026-11-28T23:47:09+01:00,481625169d9abe9987cc1017207d2bdcc7ad70e4,1.1.0-main4816251-SNAPSHOT,2026-11-29T03:01:26+0100,1,bimodal,2707.48,2.62,2701.16;2843.1;2707.48,19030,78,33,6.46179e+09,2.40425e+08,829.95
