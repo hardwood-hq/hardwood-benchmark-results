@@ -1,0 +1,1 @@
+  1.0.0.Final  fixedlist: Not supported by hardwood-core 1.0.0.Final: run-fixedlist.sh needs fixed-list-fast-path (from 1.1.0.Beta1)
