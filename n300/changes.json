@@ -1883,43 +1883,6 @@
   {
     "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
     "before_version": "1.1.0.Beta2",
-    "benchmark": "FixedSizeListScanBenchmark",
-    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
-    "contender": "rowFast[768]",
-    "epoch": "e68eea14fe066",
-    "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv",
-    "found": "2026-11-30",
-    "id": "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202@improvement@c37196860",
-    "kind": "improvement",
-    "machine": "md02f92f9f202",
-    "metrics": {
-      "alloc_bytes": {
-        "after": 34355750.0,
-        "before": 66769000.0,
-        "percent": -48.55,
-        "pvalue": 0.000102
-      },
-      "cpu_ms": {
-        "after": 55.7633,
-        "before": 98.2824,
-        "percent": -43.26,
-        "pvalue": 1.9e-05
-      },
-      "wall_ms": {
-        "after": 19.914367,
-        "before": 26.91505,
-        "percent": -26.01,
-        "pvalue": 0.000155
-      }
-    },
-    "script": "fixedlist",
-    "status": "improvement",
-    "test": "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202",
-    "version": "1.1.0.CR1"
-  },
-  {
-    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
-    "before_version": "1.1.0.Beta2",
     "benchmark": "NullableScanBenchmark",
     "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
     "contender": "hardwoodColumns[10]",
