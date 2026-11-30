@@ -1879,5 +1879,98 @@
     "status": "improvement",
     "test": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202",
     "version": "1.1.0-main3d331ab-SNAPSHOT"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "FixedSizeListScanBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "rowFast[768]",
+    "epoch": "e68eea14fe066",
+    "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv",
+    "found": "2026-11-30",
+    "id": "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "alloc_bytes": {
+        "after": 34355750.0,
+        "before": 66769000.0,
+        "percent": -48.55,
+        "pvalue": 0.000102
+      },
+      "cpu_ms": {
+        "after": 55.7633,
+        "before": 98.2824,
+        "percent": -43.26,
+        "pvalue": 1.9e-05
+      },
+      "wall_ms": {
+        "after": 19.914367,
+        "before": 26.91505,
+        "percent": -26.01,
+        "pvalue": 0.000155
+      }
+    },
+    "script": "fixedlist",
+    "status": "improvement",
+    "test": "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202",
+    "version": "1.1.0.CR1"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "NullableScanBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodColumns[10]",
+    "epoch": "e5a7e99df2cfb",
+    "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv",
+    "found": "2026-11-30",
+    "id": "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "alloc_bytes": {
+        "after": 133033666.666667,
+        "before": 281685333.333333,
+        "percent": -52.77,
+        "pvalue": 0.00098
+      }
+    },
+    "script": "nullable",
+    "status": "improvement",
+    "test": "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@md02f92f9f202",
+    "version": "1.1.0.CR1"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "NullableScanBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodColumns[50]",
+    "epoch": "ef6c9eccf48fc",
+    "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[50]@ef6c9eccf48fc.csv",
+    "found": "2026-11-30",
+    "id": "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "alloc_bytes": {
+        "after": 129803666.666667,
+        "before": 277743333.333333,
+        "percent": -53.26,
+        "pvalue": 0.000995
+      },
+      "wall_ms": {
+        "after": 90.814733,
+        "before": 108.507,
+        "percent": -16.31,
+        "pvalue": 6.2e-05
+      }
+    },
+    "script": "nullable",
+    "status": "improvement",
+    "test": "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202",
+    "version": "1.1.0.CR1"
   }
 ]
