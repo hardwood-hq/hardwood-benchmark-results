@@ -1,0 +1,7 @@
+gate fixedlist: passed before for these sources (1.1.0-main58e1b53-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-main4816251-SNAPSHOT  fixedlist  exit 0  153s
+gate nested: passed before for these sources (1.1.0-main58e1b53-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-main4816251-SNAPSHOT  nested  exit 0  80s
+gate nullable: passed before for these sources (1.1.0-abpr2024-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-main4816251-SNAPSHOT  nullable  exit 0  96s
+total 329s
