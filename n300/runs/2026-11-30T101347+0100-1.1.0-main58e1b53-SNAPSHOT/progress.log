@@ -1,0 +1,33 @@
+gate filter: passed against 1.1.0-main58e1b53-SNAPSHOT  96s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  filter  exit 0  414s
+gate bloom: passed against 1.1.0-main58e1b53-SNAPSHOT  22s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  bloom  exit 0  104s
+gate window: passed against 1.1.0-main58e1b53-SNAPSHOT  6s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  window  exit 0  106s
+gate dictfilter: passed against 1.1.0-main58e1b53-SNAPSHOT  9s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  dictfilter  exit 0  125s
+gate 1brc: passed against 1.1.0-main58e1b53-SNAPSHOT  16s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed against 1.1.0-main58e1b53-SNAPSHOT  8s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  binary  exit 0  115s
+gate nullable: passed before for these sources (1.1.0-abpr2024-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  nullable  exit 0  106s
+gate nested: passed against 1.1.0-main58e1b53-SNAPSHOT  286s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  nested  exit 0  81s
+gate nested-columns: passed against 1.1.0-main58e1b53-SNAPSHOT  281s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  nested-columns  exit 0  134s
+gate flat: passed against 1.1.0-main58e1b53-SNAPSHOT  395s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  flat  exit 0  371s
+gate narrow: passed against 1.1.0-main58e1b53-SNAPSHOT  6s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed against 1.1.0-main58e1b53-SNAPSHOT  9s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  wide  exit 0  70s
+gate fixedlist: passed against 1.1.0-main58e1b53-SNAPSHOT  6s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed against 1.1.0-main58e1b53-SNAPSHOT  4s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  write  exit 0  71s
+gate encodings: passed against 1.1.0-main58e1b53-SNAPSHOT  7s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  encodings  exit 0  277s
+gate s3: passed against 1.1.0-main58e1b53-SNAPSHOT  15s
+round 1/1  1.1.0-main58e1b53-SNAPSHOT  s3  exit 0  363s
+total 3986s

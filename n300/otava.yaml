@@ -132,6 +132,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "FlatScanBenchmark.columnarDrain@e0d3eb57274cd@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/FlatScanBenchmark/columnarDrain@e0d3eb57274cd.csv"
@@ -255,6 +267,42 @@ tests:
   "NestedScanBenchmark.hardwoodRowReaderTyped@e5a9663f26b64@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5a9663f26b64.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NestedScanBenchmark.hardwoodRowReaderTyped@e5fa5c60b48e2@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5fa5c60b48e2.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[50]@ef6c9eccf48fc.csv"
     time_column: time
     attributes: [commit, version]
     metrics:

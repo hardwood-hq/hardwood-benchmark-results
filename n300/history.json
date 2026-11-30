@@ -1882,7 +1882,7 @@
       "version": "1.1.0-main3d331ab-SNAPSHOT"
     }
   ],
-  "generated": "2026-11-30T02:09:12Z",
+  "generated": "2026-11-30T10:20:38Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
@@ -2099,10 +2099,95 @@
     },
     {
       "changes": {},
+      "commit": "58e1b53add35113e951c8bb3303ae4891a1c3cd1",
       "date": "2026-11-30",
+      "minutes": 66,
       "points": [],
       "report": "reports/2026-11-30.md",
-      "status": "Nothing recorded: the run of 1.1.0-main2b61695-SNAPSHOT recorded nothing."
+      "run": "2026-11-30T10:13:47+0100",
+      "scripts": [
+        {
+          "gate_s": 96,
+          "measure_s": 414,
+          "script": "filter"
+        },
+        {
+          "gate_s": 22,
+          "measure_s": 104,
+          "script": "bloom"
+        },
+        {
+          "gate_s": 6,
+          "measure_s": 106,
+          "script": "window"
+        },
+        {
+          "gate_s": 9,
+          "measure_s": 125,
+          "script": "dictfilter"
+        },
+        {
+          "gate_s": 16,
+          "measure_s": 232,
+          "script": "1brc"
+        },
+        {
+          "gate_s": 8,
+          "measure_s": 115,
+          "script": "binary"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 106,
+          "script": "nullable"
+        },
+        {
+          "gate_s": 286,
+          "measure_s": 81,
+          "script": "nested"
+        },
+        {
+          "gate_s": 281,
+          "measure_s": 134,
+          "script": "nested-columns"
+        },
+        {
+          "gate_s": 395,
+          "measure_s": 371,
+          "script": "flat"
+        },
+        {
+          "gate_s": 6,
+          "measure_s": 146,
+          "script": "narrow"
+        },
+        {
+          "gate_s": 9,
+          "measure_s": 70,
+          "script": "wide"
+        },
+        {
+          "gate_s": 6,
+          "measure_s": 99,
+          "script": "fixedlist"
+        },
+        {
+          "gate_s": 4,
+          "measure_s": 71,
+          "script": "write"
+        },
+        {
+          "gate_s": 7,
+          "measure_s": 277,
+          "script": "encodings"
+        },
+        {
+          "gate_s": 15,
+          "measure_s": 363,
+          "script": "s3"
+        }
+      ],
+      "version": "1.1.0-main58e1b53-SNAPSHOT"
     }
   ],
   "releases": [
@@ -2262,6 +2347,15 @@
       "unsettled": null
     },
     {
+      "benchmark": "FixedSizeListScanBenchmark",
+      "contender": "rowFast[768]",
+      "epoch": "e68eea14fe066",
+      "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv",
+      "machine": "md02f92f9f202",
+      "script": "fixedlist",
+      "unsettled": null
+    },
+    {
       "benchmark": "FlatScanBenchmark",
       "contender": "columnarDrain",
       "epoch": "e0d3eb57274cd",
@@ -2358,6 +2452,33 @@
       "file": "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5a9663f26b64.csv",
       "machine": "md02f92f9f202",
       "script": "nested",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NestedScanBenchmark",
+      "contender": "hardwoodRowReaderTyped",
+      "epoch": "e5fa5c60b48e2",
+      "file": "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5fa5c60b48e2.csv",
+      "machine": "md02f92f9f202",
+      "script": "nested",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NullableScanBenchmark",
+      "contender": "hardwoodColumns[10]",
+      "epoch": "e5a7e99df2cfb",
+      "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv",
+      "machine": "md02f92f9f202",
+      "script": "nullable",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NullableScanBenchmark",
+      "contender": "hardwoodColumns[50]",
+      "epoch": "ef6c9eccf48fc",
+      "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[50]@ef6c9eccf48fc.csv",
+      "machine": "md02f92f9f202",
+      "script": "nullable",
       "unsettled": null
     },
     {
