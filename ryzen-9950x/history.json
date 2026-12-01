@@ -1,0 +1,501 @@
+{
+  "changes": [],
+  "generated": "2026-12-01T20:40:50Z",
+  "machine_epochs": {
+    "mecc9f7d072ac": {
+      "boost": "0",
+      "cores": 16,
+      "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+      "governor": "performance",
+      "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS | OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS) | OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
+      "jvm_flags": "-Xms4g -Xmx4g -XX:+UseG1GC",
+      "max_freq_khz": "4300000",
+      "microcode": "0xb40403b",
+      "no_turbo": null
+    }
+  },
+  "nights": [
+    {
+      "commit": "0aa844047c7358cd57579ce2b22e97e7c3016d85",
+      "date": "2026-12-01",
+      "minutes": 41,
+      "report": "reports/2026-12-01.md",
+      "run": "2026-12-01T18:02:20+0100",
+      "scripts": [
+        {
+          "gate_s": 0,
+          "measure_s": 400,
+          "script": "filter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 101,
+          "script": "bloom"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 98,
+          "script": "window"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 117,
+          "script": "dictfilter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 215,
+          "script": "1brc"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 92,
+          "script": "binary"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 86,
+          "script": "nullable"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 68,
+          "script": "nested"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 87,
+          "script": "nested-columns"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 315,
+          "script": "flat"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 133,
+          "script": "narrow"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 57,
+          "script": "wide"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 92,
+          "script": "fixedlist"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 58,
+          "script": "write"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 243,
+          "script": "encodings"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 310,
+          "script": "s3"
+        }
+      ],
+      "status": "Analysis failed: recorded, but no change points were looked for (see the night's log on the machine).",
+      "version": "1.1.0-main0aa8440-SNAPSHOT"
+    }
+  ],
+  "releases": [
+    {
+      "base": "09b1fe3be7ef9de5d38d7c876d111c544825f489",
+      "commit": "09b1fe3be7ef9de5d38d7c876d111c544825f489",
+      "time": "2026-02-26T12:27:33Z",
+      "version": "1.0.0.Alpha1"
+    },
+    {
+      "base": "0cdd8920e7ea8356ed91972ae463d8615768eb3b",
+      "commit": "d042ff994c30365d226cc84c40fa83f6411e4276",
+      "time": "2026-04-02T11:38:03Z",
+      "version": "1.0.0.Beta1"
+    },
+    {
+      "base": "9f28463b8bc5bbabbed5b2e4025104490cdf1f98",
+      "commit": "9f28463b8bc5bbabbed5b2e4025104490cdf1f98",
+      "time": "2026-04-29T16:25:06Z",
+      "version": "1.0.0.Beta2"
+    },
+    {
+      "base": "67cbb682936e5afa8e0f8119d9d74f13465d5930",
+      "commit": "67cbb682936e5afa8e0f8119d9d74f13465d5930",
+      "time": "2026-05-31T18:50:14Z",
+      "version": "1.0.0.CR1"
+    },
+    {
+      "base": "80b0df891d06d75f92894d56f99d4096013ee0f9",
+      "commit": "80b0df891d06d75f92894d56f99d4096013ee0f9",
+      "time": "2026-06-07T19:03:18Z",
+      "version": "1.0.0.CR2"
+    },
+    {
+      "base": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+      "commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+      "time": "2026-06-25T10:51:35Z",
+      "version": "1.0.0.Final"
+    },
+    {
+      "base": "fe06a5d09d299c20c21823692c574edfdf780189",
+      "commit": "fe06a5d09d299c20c21823692c574edfdf780189",
+      "time": "2026-08-31T14:51:58Z",
+      "version": "1.1.0.Beta1"
+    },
+    {
+      "base": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "time": "2026-10-11T16:02:59Z",
+      "version": "1.1.0.Beta2"
+    },
+    {
+      "base": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "time": "2026-11-24T13:16:35Z",
+      "version": "1.1.0.CR1"
+    }
+  ],
+  "series": [
+    {
+      "benchmark": "BinaryScanBenchmark",
+      "contender": "hardwoodColumnViews",
+      "epoch": "eb1c73184fd44",
+      "file": "series/mecc9f7d072ac/BinaryScanBenchmark/hardwoodColumnViews@eb1c73184fd44.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "binary",
+      "unsettled": null
+    },
+    {
+      "benchmark": "BinaryScanBenchmark",
+      "contender": "hardwoodRowStrings",
+      "epoch": "ea88286eb648d",
+      "file": "series/mecc9f7d072ac/BinaryScanBenchmark/hardwoodRowStrings@ea88286eb648d.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "binary",
+      "unsettled": null
+    },
+    {
+      "benchmark": "BloomFilterBenchmark",
+      "contender": "hardwoodBloom[absent]",
+      "epoch": "e2748e4929223",
+      "file": "series/mecc9f7d072ac/BloomFilterBenchmark/hardwoodBloom[absent]@e2748e4929223.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "bloom",
+      "unsettled": null
+    },
+    {
+      "benchmark": "DictionaryFilterBenchmark",
+      "contender": "hardwoodRowIn",
+      "epoch": "e9ea1eeab2fc2",
+      "file": "series/mecc9f7d072ac/DictionaryFilterBenchmark/hardwoodRowIn@e9ea1eeab2fc2.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "dictfilter",
+      "unsettled": null
+    },
+    {
+      "benchmark": "DictionaryFilterBenchmark",
+      "contender": "hardwoodRowLtWide",
+      "epoch": "e921dc696cfe5",
+      "file": "series/mecc9f7d072ac/DictionaryFilterBenchmark/hardwoodRowLtWide@e921dc696cfe5.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "dictfilter",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FilterBenchmark",
+      "contender": "hardwoodDefault[matchAll]",
+      "epoch": "e5960e43329b5",
+      "file": "series/mecc9f7d072ac/FilterBenchmark/hardwoodDefault[matchAll]@e5960e43329b5.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "filter",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FilterBenchmark",
+      "contender": "hardwoodDefault[selective]",
+      "epoch": "ef273ed95e67f",
+      "file": null,
+      "machine": "mecc9f7d072ac",
+      "script": "filter",
+      "unsettled": "series/mecc9f7d072ac/FilterBenchmark/hardwoodDefault[selective]@ef273ed95e67f.unsettled.csv"
+    },
+    {
+      "benchmark": "FilterBenchmark",
+      "contender": "hardwoodRowReader[matchAll]",
+      "epoch": "e2070af4af58a",
+      "file": "series/mecc9f7d072ac/FilterBenchmark/hardwoodRowReader[matchAll]@e2070af4af58a.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "filter",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FilterBenchmark",
+      "contender": "hardwoodRowReader[selective]",
+      "epoch": "e77f7d13d9411",
+      "file": "series/mecc9f7d072ac/FilterBenchmark/hardwoodRowReader[selective]@e77f7d13d9411.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "filter",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FixedSizeListScanBenchmark",
+      "contender": "columnFast[768]",
+      "epoch": "e4bbd0d39fdb6",
+      "file": "series/mecc9f7d072ac/FixedSizeListScanBenchmark/columnFast[768]@e4bbd0d39fdb6.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "fixedlist",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FixedSizeListScanBenchmark",
+      "contender": "rowFast[768]",
+      "epoch": "ee532e9e88a4f",
+      "file": "series/mecc9f7d072ac/FixedSizeListScanBenchmark/rowFast[768]@ee532e9e88a4f.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "fixedlist",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FlatScanBenchmark",
+      "contender": "columnarDrain",
+      "epoch": "e0d3eb57274cd",
+      "file": "series/mecc9f7d072ac/FlatScanBenchmark/columnarDrain@e0d3eb57274cd.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "flat",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FlatScanBenchmark",
+      "contender": "hardwoodColumnar",
+      "epoch": "ede09a944fed6",
+      "file": "series/mecc9f7d072ac/FlatScanBenchmark/hardwoodColumnar@ede09a944fed6.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "flat",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FlatScanBenchmark",
+      "contender": "hardwoodRowReaderIndexed",
+      "epoch": "e2fd5775b764f",
+      "file": "series/mecc9f7d072ac/FlatScanBenchmark/hardwoodRowReaderIndexed@e2fd5775b764f.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "flat",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FloatEncodingBenchmark",
+      "contender": "hardwoodRead[ZSTD][ALP]",
+      "epoch": "ec2994a9b5a47",
+      "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodRead[ZSTD][ALP]@ec2994a9b5a47.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "encodings",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FloatEncodingBenchmark",
+      "contender": "hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]",
+      "epoch": "e8e20fe62922a",
+      "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e8e20fe62922a.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "encodings",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FloatEncodingBenchmark",
+      "contender": "hardwoodWrite[ZSTD][ALP]",
+      "epoch": "e49097b4a5400",
+      "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e49097b4a5400.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "encodings",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FloatEncodingBenchmark",
+      "contender": "hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]",
+      "epoch": "ef2970f5ab64a",
+      "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@ef2970f5ab64a.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "encodings",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NarrowScanBenchmark",
+      "contender": "hardwoodColumnar",
+      "epoch": "e044f18199212",
+      "file": "series/mecc9f7d072ac/NarrowScanBenchmark/hardwoodColumnar@e044f18199212.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "narrow",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NarrowScanBenchmark",
+      "contender": "hardwoodRowReaderIndexed",
+      "epoch": "e59cf9b37f6f5",
+      "file": "series/mecc9f7d072ac/NarrowScanBenchmark/hardwoodRowReaderIndexed@e59cf9b37f6f5.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "narrow",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NestedColumnScanBenchmark",
+      "contender": "hardwoodColumnReaders",
+      "epoch": "ead3988f9a241",
+      "file": "series/mecc9f7d072ac/NestedColumnScanBenchmark/hardwoodColumnReaders@ead3988f9a241.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "nested-columns",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NestedScanBenchmark",
+      "contender": "hardwoodRowReaderTyped",
+      "epoch": "e5fa5c60b48e2",
+      "file": "series/mecc9f7d072ac/NestedScanBenchmark/hardwoodRowReaderTyped@e5fa5c60b48e2.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "nested",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NullableScanBenchmark",
+      "contender": "hardwoodColumns[10]",
+      "epoch": "e5a7e99df2cfb",
+      "file": "series/mecc9f7d072ac/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "nullable",
+      "unsettled": null
+    },
+    {
+      "benchmark": "NullableScanBenchmark",
+      "contender": "hardwoodColumns[50]",
+      "epoch": "ef6c9eccf48fc",
+      "file": "series/mecc9f7d072ac/NullableScanBenchmark/hardwoodColumns[50]@ef6c9eccf48fc.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "nullable",
+      "unsettled": null
+    },
+    {
+      "benchmark": "OneBrcBenchmark",
+      "contender": "hardwoodColumnIds",
+      "epoch": "e6b578946ef5d",
+      "file": "series/mecc9f7d072ac/OneBrcBenchmark/hardwoodColumnIds@e6b578946ef5d.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "1brc",
+      "unsettled": null
+    },
+    {
+      "benchmark": "OneBrcBenchmark",
+      "contender": "hardwoodColumnSplits",
+      "epoch": "ee312766ec833",
+      "file": "series/mecc9f7d072ac/OneBrcBenchmark/hardwoodColumnSplits@ee312766ec833.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "1brc",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodFixedSizeBloomLookup",
+      "epoch": "ed720ee3e8431",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodFixedSizeBloomLookup@ed720ee3e8431.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodLargeBloomLookup",
+      "epoch": "e851ae5de5a67",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodLargeBloomLookup@e851ae5de5a67.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodMultiFileScan",
+      "epoch": "e5714553b017d",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodMultiFileScan@e5714553b017d.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodProjectedScan",
+      "epoch": "e210fc05a6caf",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodProjectedScan@e210fc05a6caf.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodRemoteBesideWideRemote",
+      "epoch": "e2acc55cd6201",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodRemoteBesideWideRemote@e2acc55cd6201.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "S3ScanBenchmark",
+      "contender": "hardwoodWideFilteredScan",
+      "epoch": "e360bc0b8e09d",
+      "file": "series/mecc9f7d072ac/S3ScanBenchmark/hardwoodWideFilteredScan@e360bc0b8e09d.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "s3",
+      "unsettled": null
+    },
+    {
+      "benchmark": "TimeWindowBenchmark",
+      "contender": "hardwoodColumnFiltered[last25pct]",
+      "epoch": "e3077579faf4f",
+      "file": "series/mecc9f7d072ac/TimeWindowBenchmark/hardwoodColumnFiltered[last25pct]@e3077579faf4f.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "window",
+      "unsettled": null
+    },
+    {
+      "benchmark": "TimeWindowBenchmark",
+      "contender": "hardwoodRowFiltered[last25pct]",
+      "epoch": "e8328799634e7",
+      "file": "series/mecc9f7d072ac/TimeWindowBenchmark/hardwoodRowFiltered[last25pct]@e8328799634e7.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "window",
+      "unsettled": null
+    },
+    {
+      "benchmark": "WideScanBenchmark",
+      "contender": "hardwoodColumnar",
+      "epoch": "e5c5077129af3",
+      "file": "series/mecc9f7d072ac/WideScanBenchmark/hardwoodColumnar@e5c5077129af3.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "wide",
+      "unsettled": null
+    },
+    {
+      "benchmark": "WriteBenchmark",
+      "contender": "hardwoodColumnar[ZSTD]",
+      "epoch": "e874d37616bec",
+      "file": "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnar[ZSTD]@e874d37616bec.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "write",
+      "unsettled": null
+    },
+    {
+      "benchmark": "WriteBenchmark",
+      "contender": "hardwoodRow[ZSTD]",
+      "epoch": "e641ad6953670",
+      "file": "series/mecc9f7d072ac/WriteBenchmark/hardwoodRow[ZSTD]@e641ad6953670.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "write",
+      "unsettled": null
+    }
+  ]
+}
