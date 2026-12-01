@@ -1,0 +1,23 @@
+{
+  "code": {
+    "BenchContext#create": "790af74b017f",
+    "NullableScanBenchmark#present": "53f88b2b53d2",
+    "NullableScanBenchmark#presentBits": "4cef8b50a65c",
+    "NullableScanBenchmark#scan": "c1ee71b9fc84",
+    "NullableScanBenchmark.COLUMNS": "3555aaa572e0",
+    "NullableScanBenchmark.ROWS": "1f993264f2e5",
+    "NullableScanBenchmark.Result": "77d6de1aecdc",
+    "NullableScanBenchmark.file": "e0ce48ae63d4",
+    "NullableScanBenchmark.nulls": "ce626fa03060"
+  },
+  "common": "--warmup 3 --meas 3 --time 1 --forks 3",
+  "fixture": {
+    "nullable_scan_5000000_50.parquet": "4.51e+07"
+  },
+  "method": "public Result hardwoodColumns() throws IOException { return scan(file); }",
+  "params": [
+    "{\"nulls\": \"50\"}"
+  ],
+  "preset": "--warmup 11",
+  "script": "nullable"
+}

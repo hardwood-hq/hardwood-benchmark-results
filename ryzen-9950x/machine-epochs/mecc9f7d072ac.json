@@ -1,0 +1,11 @@
+{
+  "boost": "0",
+  "cores": 16,
+  "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+  "governor": "performance",
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS | OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS) | OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
+  "jvm_flags": "-Xms4g -Xmx4g -XX:+UseG1GC",
+  "max_freq_khz": "4300000",
+  "microcode": "0xb40403b",
+  "no_turbo": null
+}
