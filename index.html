@@ -168,9 +168,9 @@
         <div>
           <div class="group">Markers</div>
           <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--release)" stroke-dasharray="2 3"/></svg>release</div>
-          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--regression)" stroke-width="1.5"/></svg>regression</div>
-          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--improvement)" stroke-width="1.5"/></svg>improvement</div>
-          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--history)" stroke-width="1.5"/></svg>regression between backfills</div>
+          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--regression)" stroke-width="1.5"/></svg>metric increased</div>
+          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="var(--improvement)" stroke-width="1.5"/></svg>metric decreased</div>
+          <div class="item"><svg class="swatch" viewBox="0 0 20 12" aria-hidden="true"><line x1="10" x2="10" y1="0" y2="12" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 2"/></svg>overall regression between backfills</div>
         </div>
       </div>
       <details class="help">
@@ -183,7 +183,7 @@
         <dt>Caller share</dt>
         <dd>The CPU time of the thread calling the benchmark against wall time. Near 1, that thread never waits on Hardwood, and wall time misses decode changes that CPU time still shows.</dd>
         <dt>Change points</dt>
-        <dd>Apache Otava finds them in wall time, CPU and allocation, from a 3, 5 and 1 % change up. A regression at a commit a night measured opens an issue; one at a commit only backfills measured is drawn grey and opens none. Hover a line for the change in the history and, for a new regression, the change when both commits ran again side by side; click it to open its issue or, where it has none, the commits between the measured one before it and its own on GitHub. The latest run lists the change points it found, which can lie at commits measured nights before it; the panel gives their commit dates, and hovering a number the metrics that moved.</dd>
+        <dd>Apache Otava finds them in wall time, CPU and allocation, from a 3, 5 and 1 % change up. Each marker shows the direction of the metric on its chart. Dashed markers indicate an overall regression at a commit measured only by backfills. Only overall regressions at nightly commits are eligible for regression alerts. Hover a line for the change in the history and, for a new regression, the change when both commits ran again side by side; click it to open its issue or, where it has none, the commits between the measured one before it and its own on GitHub. The latest run lists the change points it found, which can lie at commits measured nights before it; the panel gives their commit dates, and hovering a number the metrics that moved.</dd>
         <dt>Epochs</dt>
         <dd>A new epoch starts when what a contender measures changes, such as its preset. Each epoch has its own colour: the current one blue, superseded ones faded. Unsettled points stay off the line and out of the change-point analysis; a contender whose current epoch has not settled for 3 nights in a row is marked, and opens an issue.</dd>
         <dt>Time per run</dt>
@@ -345,13 +345,13 @@ function chart(epochs, metric, unit, span, releases, changes) {
   }
   for (const c of changes) {
     if (!inside(c.t)) continue;
-    const color = c.status === "regression" ? "var(--regression)" : c.kind === "improvement" ? "var(--improvement)" : "var(--history)";
+    const color = c.metrics[metric].percent > 0 ? "var(--regression)" : "var(--improvement)";
     plot.append(el("line", {x1: x(c.t), x2: x(c.t), y1: T, y2: H - B, stroke: color, "stroke-width": 1.5,
-      class: "change", "data-change": c.id}));
+      class: "change", "data-change": c.id, "stroke-dasharray": c.status === "history" ? "5 2" : "none"}));
     const moved = Object.entries(c.metrics).map(([m, v]) => `${m} ${v.percent > 0 ? "+" : ""}${v.percent.toFixed(1)} %`);
     const beside = Object.entries((c.side_by_side || {}).metrics || {})
       .map(([m, v]) => `side by side ${m} ${v.percent > 0 ? "+" : ""}${v.percent.toFixed(1)} %`);
-    const hit = marker(x(c.t), [STATUS_WORDS[c.status] || c.status,
+    const hit = marker(x(c.t), [`Overall ${STATUS_WORDS[c.status] || c.status}`,
       `${c.before_commit.slice(0, 9)} → ${c.commit.slice(0, 9)}`, ...moved, ...beside,
       c.issue ? "Click the line to open " + c.issue + " ↗" : "Click the line to open its commits on GitHub ↗"]);
     // Without an issue, the commits from the measured one before the change up to its own.
@@ -527,18 +527,14 @@ function lastNight(panel, nights, changes) {
     fact(facts, "Version", link).className = "version";
     fact(facts, "Run time", night.minutes ? `${night.minutes} min` : "–");
     const lines = [];
-    const counts = new Map();
     for (const [status, one, many] of CHANGE_WORDS) {
-      if (night.changes[status]) counts.set(one, {many, status, n: (counts.has(one) ? counts.get(one).n : 0) + night.changes[status]});
-    }
-    for (const [one, {many, status, n}] of counts) {
+      const points = changes.filter(c => c.found === night.date && c.status === status);
+      const n = points.length;
+      if (!n) continue;
       const line = div(status === "regression" || status === "unstable" ? "bad" : "");
       const text = div("", `${n} ${n > 1 ? many : one} found`);
       const numbers = div("jumps");
       line.append(text, numbers);
-      const points = (night.points || []).filter(f => f.status === status);
-      const found = points.map(f => changes.find(c => c.found === night.date && c.status === f.status
-        && c.machine === f.machine && c.benchmark === f.benchmark && c.contender === f.contender));
       // Numbered, the name on hover: a contender's full name would not fit the panel.
       const jumps = points.map((f, i) => {
         const a = document.createElement("a");
@@ -555,12 +551,11 @@ function lastNight(panel, nights, changes) {
       // found it: once the series have loaded, each gets its metrics and commit date, the line its dates.
       shown.rendered.then(() => {
         const dates = new Set();
-        found.forEach((c, i) => {
-          if (!c) return;
+        points.forEach((c, i) => {
           const when = isNaN(c.t) ? c.commit.slice(0, 9) : day(c.t);
           if (!isNaN(c.t)) dates.add(day(c.t));
           const moved = Object.entries(c.metrics).map(([m, v]) => `${METRIC_LABELS[m] || m} ${v.percent > 0 ? "+" : ""}${v.percent.toFixed(1)} %`);
-          jumps[i].title = `${points[i].benchmark.replace(/Benchmark$/, "")} · ${points[i].contender}: ${moved.join(", ")} at the commit of ${when}; show its charts`;
+          jumps[i].title = `${c.benchmark.replace(/Benchmark$/, "")} · ${c.contender}: ${moved.join(", ")} at the commit of ${when}; show its charts`;
         });
         const sorted = [...dates].sort();
         if (sorted.length) text.append(sorted.length === 1 ? ` at the commit of ${sorted[0]}`
