@@ -108,6 +108,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "FixedSizeListScanBenchmark.columnFast[768]@e4bbd0d39fdb6@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FixedSizeListScanBenchmark/columnFast[768]@e4bbd0d39fdb6.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "FixedSizeListScanBenchmark.columnFast[768]@ebe7477cfa3bb@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/FixedSizeListScanBenchmark/columnFast[768]@ebe7477cfa3bb.csv"
@@ -135,6 +147,18 @@ tests:
   "FixedSizeListScanBenchmark.rowFast[768]@e68eea14fe066@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "FixedSizeListScanBenchmark.rowFast[768]@ee532e9e88a4f@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@ee532e9e88a4f.csv"
     time_column: time
     attributes: [commit, version]
     metrics:

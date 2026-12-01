@@ -1936,9 +1936,127 @@
       "status": "improvement",
       "test": "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202",
       "version": "1.1.0.CR1"
+    },
+    {
+      "before_commit": "4e51455c6887e7b8ba2594d5b58a8159be630ba3",
+      "before_version": "1.1.0-main4e51455-SNAPSHOT",
+      "benchmark": "BloomFilterBenchmark",
+      "commit": "5f5b27b66cdaf7ee68e7461b3828b16bffbfc1c5",
+      "contender": "hardwoodBloom[absent]",
+      "epoch": "e2748e4929223",
+      "file": "series/md02f92f9f202/BloomFilterBenchmark/hardwoodBloom[absent]@e2748e4929223.csv",
+      "found": "2026-12-01",
+      "id": "BloomFilterBenchmark.hardwoodBloom[absent]@e2748e4929223@md02f92f9f202@regression@5f5b27b66",
+      "kind": "regression",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "cpu_ms": {
+          "after": 0.63584,
+          "before": 0.46264,
+          "percent": 37.44,
+          "pvalue": 0.00084
+        }
+      },
+      "script": "bloom",
+      "status": "history",
+      "test": "BloomFilterBenchmark.hardwoodBloom[absent]@e2748e4929223@md02f92f9f202",
+      "version": "1.1.0-main5f5b27b-SNAPSHOT"
+    },
+    {
+      "before_commit": "481625169d9abe9987cc1017207d2bdcc7ad70e4",
+      "before_version": "1.1.0-main4816251-SNAPSHOT",
+      "benchmark": "FloatEncodingBenchmark",
+      "commit": "58e1b53add35113e951c8bb3303ae4891a1c3cd1",
+      "contender": "hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]",
+      "epoch": "e1835d93d9859",
+      "file": "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e1835d93d9859.csv",
+      "found": "2026-12-01",
+      "id": "FloatEncodingBenchmark.hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e1835d93d9859@md02f92f9f202@improvement@58e1b53ad",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "cpu_ms": {
+          "after": 278.7895,
+          "before": 386.740778,
+          "percent": -27.91,
+          "pvalue": 0.0
+        },
+        "wall_ms": {
+          "after": 53.6903,
+          "before": 69.779589,
+          "percent": -23.06,
+          "pvalue": 0.0
+        }
+      },
+      "script": "encodings",
+      "status": "improvement",
+      "test": "FloatEncodingBenchmark.hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e1835d93d9859@md02f92f9f202",
+      "version": "1.1.0-main58e1b53-SNAPSHOT"
+    },
+    {
+      "before_commit": "58e1b53add35113e951c8bb3303ae4891a1c3cd1",
+      "before_version": "1.1.0-main58e1b53-SNAPSHOT",
+      "benchmark": "NullableScanBenchmark",
+      "commit": "eda83ff35bac3ae1484435bb82932020ff73b8e3",
+      "contender": "hardwoodColumns[10]",
+      "epoch": "e5a7e99df2cfb",
+      "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv",
+      "found": "2026-12-01",
+      "id": "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@md02f92f9f202@improvement@eda83ff35",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "cpu_ms": {
+          "after": 362.632,
+          "before": 644.675214,
+          "percent": -43.75,
+          "pvalue": 0.0
+        },
+        "wall_ms": {
+          "after": 53.3522,
+          "before": 87.71675,
+          "percent": -39.18,
+          "pvalue": 0.0
+        }
+      },
+      "script": "nullable",
+      "status": "improvement",
+      "test": "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@md02f92f9f202",
+      "version": "1.1.0-maineda83ff-SNAPSHOT"
+    },
+    {
+      "before_commit": "58e1b53add35113e951c8bb3303ae4891a1c3cd1",
+      "before_version": "1.1.0-main58e1b53-SNAPSHOT",
+      "benchmark": "NullableScanBenchmark",
+      "commit": "eda83ff35bac3ae1484435bb82932020ff73b8e3",
+      "contender": "hardwoodColumns[50]",
+      "epoch": "ef6c9eccf48fc",
+      "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[50]@ef6c9eccf48fc.csv",
+      "found": "2026-12-01",
+      "id": "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202@improvement@eda83ff35",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "cpu_ms": {
+          "after": 277.826,
+          "before": 692.989615,
+          "percent": -59.91,
+          "pvalue": 0.0
+        },
+        "wall_ms": {
+          "after": 45.2665,
+          "before": 90.76245,
+          "percent": -50.13,
+          "pvalue": 0.0
+        }
+      },
+      "script": "nullable",
+      "status": "improvement",
+      "test": "NullableScanBenchmark.hardwoodColumns[50]@ef6c9eccf48fc@md02f92f9f202",
+      "version": "1.1.0-maineda83ff-SNAPSHOT"
     }
   ],
-  "generated": "2026-11-30T12:14:09Z",
+  "generated": "2026-12-01T02:55:30Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
@@ -2261,6 +2379,130 @@
         }
       ],
       "version": "1.1.0-main58e1b53-SNAPSHOT"
+    },
+    {
+      "changes": {
+        "history": 1,
+        "improvement": 3
+      },
+      "commit": "eda83ff35bac3ae1484435bb82932020ff73b8e3",
+      "date": "2026-12-01",
+      "minutes": 54,
+      "points": [
+        {
+          "benchmark": "BloomFilterBenchmark",
+          "contender": "hardwoodBloom[absent]",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "history"
+        },
+        {
+          "benchmark": "FloatEncodingBenchmark",
+          "contender": "hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "improvement"
+        },
+        {
+          "benchmark": "NullableScanBenchmark",
+          "contender": "hardwoodColumns[10]",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "improvement"
+        },
+        {
+          "benchmark": "NullableScanBenchmark",
+          "contender": "hardwoodColumns[50]",
+          "issue": null,
+          "machine": "md02f92f9f202",
+          "status": "improvement"
+        }
+      ],
+      "report": "reports/2026-12-01.md",
+      "run": "2026-12-01T03:01:27+0100",
+      "scripts": [
+        {
+          "gate_s": 0,
+          "measure_s": 462,
+          "script": "filter"
+        },
+        {
+          "gate_s": 22,
+          "measure_s": 104,
+          "script": "bloom"
+        },
+        {
+          "gate_s": 6,
+          "measure_s": 106,
+          "script": "window"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 124,
+          "script": "dictfilter"
+        },
+        {
+          "gate_s": 16,
+          "measure_s": 232,
+          "script": "1brc"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 117,
+          "script": "binary"
+        },
+        {
+          "gate_s": 8,
+          "measure_s": 94,
+          "script": "nullable"
+        },
+        {
+          "gate_s": 280,
+          "measure_s": 81,
+          "script": "nested"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 130,
+          "script": "nested-columns"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 370,
+          "script": "flat"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 147,
+          "script": "narrow"
+        },
+        {
+          "gate_s": 9,
+          "measure_s": 69,
+          "script": "wide"
+        },
+        {
+          "gate_s": 7,
+          "measure_s": 98,
+          "script": "fixedlist"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 71,
+          "script": "write"
+        },
+        {
+          "gate_s": 6,
+          "measure_s": 277,
+          "script": "encodings"
+        },
+        {
+          "gate_s": 15,
+          "measure_s": 361,
+          "script": "s3"
+        }
+      ],
+      "version": "1.1.0-maineda83ff-SNAPSHOT"
     }
   ],
   "releases": [
@@ -2404,6 +2646,15 @@
     {
       "benchmark": "FixedSizeListScanBenchmark",
       "contender": "columnFast[768]",
+      "epoch": "e4bbd0d39fdb6",
+      "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/columnFast[768]@e4bbd0d39fdb6.csv",
+      "machine": "md02f92f9f202",
+      "script": "fixedlist",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FixedSizeListScanBenchmark",
+      "contender": "columnFast[768]",
       "epoch": "ebe7477cfa3bb",
       "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/columnFast[768]@ebe7477cfa3bb.csv",
       "machine": "md02f92f9f202",
@@ -2424,6 +2675,15 @@
       "contender": "rowFast[768]",
       "epoch": "e68eea14fe066",
       "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@e68eea14fe066.csv",
+      "machine": "md02f92f9f202",
+      "script": "fixedlist",
+      "unsettled": null
+    },
+    {
+      "benchmark": "FixedSizeListScanBenchmark",
+      "contender": "rowFast[768]",
+      "epoch": "ee532e9e88a4f",
+      "file": "series/md02f92f9f202/FixedSizeListScanBenchmark/rowFast[768]@ee532e9e88a4f.csv",
       "machine": "md02f92f9f202",
       "script": "fixedlist",
       "unsettled": null

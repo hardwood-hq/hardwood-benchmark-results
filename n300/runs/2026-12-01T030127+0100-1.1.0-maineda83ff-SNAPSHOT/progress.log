@@ -1,0 +1,33 @@
+gate filter: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  filter  exit 0  462s
+gate bloom: passed against 1.1.0-maineda83ff-SNAPSHOT  22s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  bloom  exit 0  104s
+gate window: passed against 1.1.0-maineda83ff-SNAPSHOT  6s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  window  exit 0  106s
+gate dictfilter: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  dictfilter  exit 0  124s
+gate 1brc: passed against 1.1.0-maineda83ff-SNAPSHOT  16s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  binary  exit 0  117s
+gate nullable: passed against 1.1.0-maineda83ff-SNAPSHOT  8s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  nullable  exit 0  94s
+gate nested: passed against 1.1.0-maineda83ff-SNAPSHOT  280s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  nested  exit 0  81s
+gate nested-columns: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  nested-columns  exit 0  130s
+gate flat: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  flat  exit 0  370s
+gate narrow: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  narrow  exit 0  147s
+gate wide: passed against 1.1.0-maineda83ff-SNAPSHOT  9s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  wide  exit 0  69s
+gate fixedlist: passed against 1.1.0-maineda83ff-SNAPSHOT  7s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  fixedlist  exit 0  98s
+gate write: passed before for these sources (1.1.0-qc67a517-SNAPSHOT 2026-11-30)
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  write  exit 0  71s
+gate encodings: passed against 1.1.0-maineda83ff-SNAPSHOT  6s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  encodings  exit 0  277s
+gate s3: passed against 1.1.0-maineda83ff-SNAPSHOT  15s
+round 1/1  1.1.0-maineda83ff-SNAPSHOT  s3  exit 0  361s
+total 3217s

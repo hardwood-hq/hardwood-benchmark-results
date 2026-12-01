@@ -1,0 +1,5 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	FloatEncodingBenchmark	hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]	53.551	-	-
+unpinned	FloatEncodingBenchmark	hardwoodRead[ZSTD][ALP]	32.156	-	-
+unpinned	FloatEncodingBenchmark	hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]	200.183	-	-
+unpinned	FloatEncodingBenchmark	hardwoodWrite[ZSTD][ALP]	107.520	-	-
