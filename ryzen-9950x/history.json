@@ -1,6 +1,6 @@
 {
   "changes": [],
-  "generated": "2026-12-01T20:40:50Z",
+  "generated": "2026-12-02T02:41:46Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
@@ -105,6 +105,96 @@
       ],
       "status": "Analysis failed: recorded, but no change points were looked for (see the night's log on the machine).",
       "version": "1.1.0-main0aa8440-SNAPSHOT"
+    },
+    {
+      "commit": "26bfc1275e6795f1e44e89f302e75e2149ca14b0",
+      "date": "2026-12-02",
+      "minutes": 41,
+      "report": "reports/2026-12-02.md",
+      "run": "2026-12-02T03:00:20+0100",
+      "scripts": [
+        {
+          "gate_s": 0,
+          "measure_s": 411,
+          "script": "filter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 100,
+          "script": "bloom"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 98,
+          "script": "window"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 117,
+          "script": "dictfilter"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 214,
+          "script": "1brc"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 92,
+          "script": "binary"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 87,
+          "script": "nullable"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 67,
+          "script": "nested"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 85,
+          "script": "nested-columns"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 314,
+          "script": "flat"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 134,
+          "script": "narrow"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 57,
+          "script": "wide"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 92,
+          "script": "fixedlist"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 58,
+          "script": "write"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 244,
+          "script": "encodings"
+        },
+        {
+          "gate_s": 0,
+          "measure_s": 310,
+          "script": "s3"
+        }
+      ],
+      "version": "1.1.0-main26bfc12-SNAPSHOT"
     }
   ],
   "releases": [
@@ -222,7 +312,7 @@
       "benchmark": "FilterBenchmark",
       "contender": "hardwoodDefault[selective]",
       "epoch": "ef273ed95e67f",
-      "file": null,
+      "file": "series/mecc9f7d072ac/FilterBenchmark/hardwoodDefault[selective]@ef273ed95e67f.csv",
       "machine": "mecc9f7d072ac",
       "script": "filter",
       "unsettled": "series/mecc9f7d072ac/FilterBenchmark/hardwoodDefault[selective]@ef273ed95e67f.unsettled.csv"

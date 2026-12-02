@@ -72,6 +72,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "FilterBenchmark.hardwoodDefault[selective]@ef273ed95e67f@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/FilterBenchmark/hardwoodDefault[selective]@ef273ed95e67f.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "FilterBenchmark.hardwoodRowReader[matchAll]@e2070af4af58a@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/FilterBenchmark/hardwoodRowReader[matchAll]@e2070af4af58a.csv"

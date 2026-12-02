@@ -1,0 +1,11 @@
+rows	10000000
+bytes	207688169
+rowGroupMb	16
+rowGroups	13
+fixture	window_benchmark_10000000_16mb.parquet:207688169
+java	Java 25.0.5.1 (Eclipse Adoptium)
+hardwood	1.1.0-main26bfc12-SNAPSHOT (26bfc12)
+simd	scalar
+threads	16 (default)
+machine	AMD Ryzen 9 9950X 16-Core Processor (16 cores)
+preset	regression

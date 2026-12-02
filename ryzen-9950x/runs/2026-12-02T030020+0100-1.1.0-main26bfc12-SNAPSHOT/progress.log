@@ -1,0 +1,33 @@
+gate filter: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  filter  exit 0  411s
+gate bloom: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  bloom  exit 0  100s
+gate window: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  window  exit 0  98s
+gate dictfilter: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  dictfilter  exit 0  117s
+gate 1brc: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  1brc  exit 0  214s
+gate binary: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  binary  exit 0  92s
+gate nullable: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  nullable  exit 0  87s
+gate nested: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  nested  exit 0  67s
+gate nested-columns: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  nested-columns  exit 0  85s
+gate flat: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  flat  exit 0  314s
+gate narrow: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  narrow  exit 0  134s
+gate wide: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  wide  exit 0  57s
+gate fixedlist: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  fixedlist  exit 0  92s
+gate write: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  write  exit 0  58s
+gate encodings: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  encodings  exit 0  244s
+gate s3: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0-main26bfc12-SNAPSHOT  s3  exit 0  310s
+total 2482s
