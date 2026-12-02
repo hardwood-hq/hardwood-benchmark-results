@@ -1,0 +1,33 @@
+gate 1brc: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  1brc  exit 0  232s
+gate binary: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  binary  exit 0  93s
+gate bloom: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  bloom  exit 0  101s
+gate dictfilter: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  dictfilter  exit 0  117s
+gate encodings: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  encodings  exit 0  124s
+gate filter: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  filter  exit 0  401s
+gate fixedlist: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  fixedlist  exit 0  92s
+gate flat: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  flat  exit 0  324s
+gate narrow: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  narrow  exit 0  135s
+gate nested: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  nested  exit 0  68s
+gate nested-columns: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  nested-columns  exit 0  114s
+gate nullable: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  nullable  exit 0  87s
+gate s3: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  s3  exit 0  369s
+gate wide: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  wide  exit 0  68s
+gate window: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  window  exit 0  99s
+gate write: passed before for these sources (1.1.0-main533e774-SNAPSHOT 2026-12-01)
+round 1/1  1.1.0.Beta2  write  exit 0  60s
+total 2484s

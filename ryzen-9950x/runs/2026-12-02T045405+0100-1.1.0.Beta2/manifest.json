@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-02T04:54:05+0100",
+  "benchmarks": "08e8b861bcfc36b1b83309816805d2e79f0f5be0",
+  "profile": "nightly",
+  "rounds": 1,
+  "machine": "ryzen-9950x",
+  "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+  "cores": 16,
+  "microcode": "0xb40403b",
+  "kernel": "7.3.6-300.fc45.x86_64",
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS | OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS) | OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
+  "jvm_flags": "-Xms4g -Xmx4g -XX:+UseG1GC",
+  "governor": "performance",
+  "max_freq_khz": "4300000",
+  "no_turbo": null,
+  "boost": "0",
+  "load": "3.22 3.05 4.49 1/512 2899824"
+}
