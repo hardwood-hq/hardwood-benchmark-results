@@ -1,0 +1,33 @@
+gate filter: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  filter  exit 0  463s
+gate bloom: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  bloom  exit 0  104s
+gate window: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  window  exit 0  107s
+gate dictfilter: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  dictfilter  exit 0  124s
+gate 1brc: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  binary  exit 0  115s
+gate nullable: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  nullable  exit 0  95s
+gate nested: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  nested  exit 0  81s
+gate nested-columns: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  nested-columns  exit 0  128s
+gate flat: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  flat  exit 0  370s
+gate narrow: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  wide  exit 0  70s
+gate fixedlist: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  write  exit 0  71s
+gate encodings: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  encodings  exit 0  278s
+gate s3: passed before for these sources (1.1.0-main26bfc12-SNAPSHOT 2026-12-02)
+round 1/1  1.1.0-maina20a650-SNAPSHOT  s3  exit 0  362s
+total 2849s
