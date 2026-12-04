@@ -1,0 +1,10 @@
+rows	10905067
+bytes	151251087
+window	2016-01–2016-01
+fixture	yellow_tripdata_2016-01.parquet:151251087
+java	Java 25.0.5.1 (Eclipse Adoptium)
+hardwood	1.1.0-mainc44bfa9-SNAPSHOT (c44bfa9)
+simd	scalar
+threads	16 (default)
+machine	AMD Ryzen 9 9950X 16-Core Processor (16 cores)
+preset	regression

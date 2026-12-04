@@ -1,0 +1,9 @@
+rows	5000000
+fixture.hardwoodColumns[10]	nullable_scan_5000000_10.parquet:79951958
+fixture.hardwoodColumns[50]	nullable_scan_5000000_50.parquet:45132830
+java	Java 25.0.5.1 (Eclipse Adoptium)
+hardwood	1.1.0-mainc44bfa9-SNAPSHOT (c44bfa9)
+simd	scalar
+threads	16 (default)
+machine	AMD Ryzen 9 9950X 16-Core Processor (16 cores)
+preset	regression
