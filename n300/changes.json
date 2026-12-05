@@ -2662,5 +2662,123 @@
     "status": "improvement",
     "test": "NestedScanBenchmark.hardwoodRowReaderTyped@e5fa5c60b48e2@md02f92f9f202",
     "version": "1.1.0-main163e440-SNAPSHOT"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "MixedReadBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodColumnIdCity",
+    "epoch": "ebf28556793fa",
+    "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdCity@ebf28556793fa.csv",
+    "found": "2026-12-05",
+    "id": "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "wall_ms": {
+        "after": 13.6809,
+        "before": 74.436167,
+        "percent": -81.62,
+        "pvalue": 0.000396
+      }
+    },
+    "script": "mixed",
+    "status": "improvement",
+    "test": "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@md02f92f9f202",
+    "version": "1.1.0.CR1"
+  },
+  {
+    "before_commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+    "before_version": "1.0.0.Final",
+    "benchmark": "MixedReadBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodColumnIdTags",
+    "epoch": "e32182776518b",
+    "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdTags@e32182776518b.csv",
+    "found": "2026-12-05",
+    "id": "MixedReadBenchmark.hardwoodColumnIdTags@e32182776518b@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "alloc_bytes": {
+        "after": 107771000.0,
+        "before": 486023000.0,
+        "percent": -77.83,
+        "pvalue": 1e-06
+      },
+      "cpu_ms": {
+        "after": 227.059667,
+        "before": 610.0,
+        "percent": -62.78,
+        "pvalue": 7.3e-05
+      },
+      "wall_ms": {
+        "after": 32.856333,
+        "before": 302.299,
+        "percent": -89.13,
+        "pvalue": 3e-06
+      }
+    },
+    "script": "mixed",
+    "status": "improvement",
+    "test": "MixedReadBenchmark.hardwoodColumnIdTags@e32182776518b@md02f92f9f202",
+    "version": "1.1.0.CR1"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "MixedReadBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodRowIdCityFiltered",
+    "epoch": "e16f786cc925f",
+    "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdCityFiltered@e16f786cc925f.csv",
+    "found": "2026-12-05",
+    "id": "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@md02f92f9f202@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "cpu_ms": {
+        "after": 116.047633,
+        "before": 251.481333,
+        "percent": -53.85,
+        "pvalue": 0.000115
+      },
+      "wall_ms": {
+        "after": 51.18085,
+        "before": 121.174333,
+        "percent": -57.76,
+        "pvalue": 0.000122
+      }
+    },
+    "script": "mixed",
+    "status": "improvement",
+    "test": "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@md02f92f9f202",
+    "version": "1.1.0.CR1"
+  },
+  {
+    "before_commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+    "before_version": "1.0.0.Final",
+    "benchmark": "MixedReadBenchmark",
+    "commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "contender": "hardwoodRowIdTagsFiltered",
+    "epoch": "eeff3d6a029e2",
+    "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdTagsFiltered@eeff3d6a029e2.csv",
+    "found": "2026-12-05",
+    "id": "MixedReadBenchmark.hardwoodRowIdTagsFiltered@eeff3d6a029e2@md02f92f9f202@improvement@29c1af9c1",
+    "kind": "improvement",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "wall_ms": {
+        "after": 163.119333,
+        "before": 331.508,
+        "percent": -50.79,
+        "pvalue": 0.000309
+      }
+    },
+    "script": "mixed",
+    "status": "improvement",
+    "test": "MixedReadBenchmark.hardwoodRowIdTagsFiltered@eeff3d6a029e2@md02f92f9f202",
+    "version": "1.1.0.Beta2"
   }
 ]
