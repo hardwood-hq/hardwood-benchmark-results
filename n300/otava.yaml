@@ -252,6 +252,102 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdCity@ebf28556793fa.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdCityFiltered@e61d0c1b6a00f@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdCityFiltered@e61d0c1b6a00f.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdTags@e32182776518b@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdTags@e32182776518b.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdTagsFiltered@e8e5cdbd81369@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdTagsFiltered@e8e5cdbd81369.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodRowIdCity@e483406bd81f3@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdCity@e483406bd81f3.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdCityFiltered@e16f786cc925f.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodRowIdTags@e9bf045e636f4@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdTags@e9bf045e636f4.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodRowIdTagsFiltered@eeff3d6a029e2@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdTagsFiltered@eeff3d6a029e2.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "NarrowScanBenchmark.hardwoodColumnar@e044f18199212@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/NarrowScanBenchmark/hardwoodColumnar@e044f18199212.csv"
