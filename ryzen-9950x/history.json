@@ -1375,9 +1375,90 @@
       "status": "improvement",
       "test": "NestedScanBenchmark.hardwoodRowReaderTyped@e5fa5c60b48e2@mecc9f7d072ac",
       "version": "1.1.0-main163e440-SNAPSHOT"
+    },
+    {
+      "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "before_version": "1.1.0.Beta2",
+      "benchmark": "MixedReadBenchmark",
+      "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "contender": "hardwoodColumnIdCity",
+      "epoch": "ebf28556793fa",
+      "file": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCity@ebf28556793fa.csv",
+      "found": "2026-12-05",
+      "id": "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@mecc9f7d072ac@improvement@c37196860",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 3.002453,
+          "before": 16.7942,
+          "percent": -82.12,
+          "pvalue": 2.5e-05
+        }
+      },
+      "script": "mixed",
+      "status": "improvement",
+      "test": "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@mecc9f7d072ac",
+      "version": "1.1.0.CR1"
+    },
+    {
+      "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "before_version": "1.1.0.Beta2",
+      "benchmark": "MixedReadBenchmark",
+      "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "contender": "hardwoodRowIdCityFiltered",
+      "epoch": "e16f786cc925f",
+      "file": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodRowIdCityFiltered@e16f786cc925f.csv",
+      "found": "2026-12-05",
+      "id": "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@mecc9f7d072ac@improvement@c37196860",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "cpu_ms": {
+          "after": 32.7292,
+          "before": 62.239833,
+          "percent": -47.41,
+          "pvalue": 0.000253
+        },
+        "wall_ms": {
+          "after": 11.54515,
+          "before": 33.732333,
+          "percent": -65.77,
+          "pvalue": 0.000187
+        }
+      },
+      "script": "mixed",
+      "status": "improvement",
+      "test": "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@mecc9f7d072ac",
+      "version": "1.1.0.CR1"
+    },
+    {
+      "before_commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+      "before_version": "1.0.0.Final",
+      "benchmark": "MixedReadBenchmark",
+      "commit": "fe06a5d09d299c20c21823692c574edfdf780189",
+      "contender": "hardwoodRowIdTags",
+      "epoch": "e9bf045e636f4",
+      "file": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodRowIdTags@e9bf045e636f4.csv",
+      "found": "2026-12-05",
+      "id": "MixedReadBenchmark.hardwoodRowIdTags@e9bf045e636f4@mecc9f7d072ac@improvement@fe06a5d09",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 43.04084,
+          "before": 74.5001,
+          "percent": -42.23,
+          "pvalue": 0.000845
+        }
+      },
+      "script": "mixed",
+      "status": "improvement",
+      "test": "MixedReadBenchmark.hardwoodRowIdTags@e9bf045e636f4@mecc9f7d072ac",
+      "version": "1.1.0.Beta1"
     }
   ],
-  "generated": "2026-12-05T03:16:09Z",
+  "generated": "2026-12-05T03:16:14Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
