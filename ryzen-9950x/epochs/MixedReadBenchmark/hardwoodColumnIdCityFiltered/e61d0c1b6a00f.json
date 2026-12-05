@@ -1,0 +1,23 @@
+{
+  "code": {
+    "BenchContext#create": "790af74b017f",
+    "MixedReadBenchmark#columns": "428cbd50626d",
+    "MixedReadBenchmark#idPositive": "7ff975f97750",
+    "MixedReadBenchmark#presentSum": "4cea6ceb0fc1",
+    "MixedReadBenchmark.ID_CITY": "58f2d828e352",
+    "MixedReadBenchmark.ROWS": "91719a2fc4f8",
+    "MixedReadBenchmark.Result": "83cc88d48b66",
+    "MixedReadBenchmark.context": "7e78b16ee172",
+    "MixedReadBenchmark.file": "924b87510ad6"
+  },
+  "common": "--warmup 3 --meas 3 --time 1 --forks 3",
+  "fixture": {
+    "mixed_read_2000000_with_code.parquet": "7.72e+07"
+  },
+  "method": "public Result hardwoodColumnIdCityFiltered() throws IOException { return columns(file, ID_CITY, idPositive(), context); }",
+  "params": [
+    "{}"
+  ],
+  "preset": "--warmup 10",
+  "script": "mixed"
+}

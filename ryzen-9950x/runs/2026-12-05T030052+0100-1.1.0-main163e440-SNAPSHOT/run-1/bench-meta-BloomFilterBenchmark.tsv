@@ -1,0 +1,12 @@
+rows	8000000
+bytes	138542666
+window	unique 64-bit key
+fixture	lookup_bloom_8000000.parquet:138542666
+fixture.hardwoodNoBloom	lookup_nobloom_8000000.parquet:128056878
+fixture.parquetJavaNoBloom	lookup_nobloom_8000000.parquet:128056878
+java	Java 25.0.5.1 (Eclipse Adoptium)
+hardwood	1.1.0-main163e440-SNAPSHOT (163e440)
+simd	scalar
+threads	16 (default)
+machine	AMD Ryzen 9 9950X 16-Core Processor (16 cores)
+preset	regression
