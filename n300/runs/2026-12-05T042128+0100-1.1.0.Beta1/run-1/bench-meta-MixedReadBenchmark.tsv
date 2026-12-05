@@ -1,0 +1,18 @@
+rows	2000000
+fixture.hardwoodRowId	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodRowIdCity	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodRowIdCityFiltered	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodRowIdCode	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodRowIdTags	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodRowIdTagsFiltered	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodColumnId	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodColumnIdCity	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodColumnIdCityFiltered	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodColumnIdTags	mixed_read_2000000_with_code.parquet:77174326
+fixture.hardwoodColumnIdTagsFiltered	mixed_read_2000000_with_code.parquet:77174326
+java	Java 25.0.4 (Eclipse Adoptium)
+hardwood	1.1.0.Beta1 (fe06a5d)
+simd	scalar
+threads	8 (default)
+machine	Intel(R) Core(TM) i3-N300 (8 cores)
+preset	regression
