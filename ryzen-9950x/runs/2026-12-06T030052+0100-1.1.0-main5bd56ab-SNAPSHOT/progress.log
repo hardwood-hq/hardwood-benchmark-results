@@ -1,0 +1,35 @@
+gate filter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  filter  exit 0  412s
+gate bloom: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  bloom  exit 0  101s
+gate window: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  window  exit 0  98s
+gate dictfilter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  dictfilter  exit 0  117s
+gate 1brc: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  1brc  exit 0  217s
+gate binary: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  binary  exit 0  92s
+gate nullable: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  nullable  exit 0  86s
+gate mixed: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  mixed  exit 0  322s
+gate nested: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  nested  exit 0  67s
+gate nested-columns: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  nested-columns  exit 0  86s
+gate flat: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  flat  exit 0  314s
+gate narrow: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  narrow  exit 0  133s
+gate wide: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  wide  exit 0  58s
+gate fixedlist: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  fixedlist  exit 0  92s
+gate write: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  write  exit 0  59s
+gate encodings: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  encodings  exit 0  244s
+gate s3: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main5bd56ab-SNAPSHOT  s3  exit 0  310s
+total 2809s
