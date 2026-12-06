@@ -1,65 +1,68 @@
-# Nightly 2026-12-05
+# Nightly 2026-12-06
 
 | | |
 |---|---|
-| Version | 1.1.0-main163e440-SNAPSHOT |
-| Commit | [163e440df](https://github.com/hardwood-hq/hardwood/commit/163e440dfc20ee902ebb6a1f3520b559e1c3e798) |
-| Run | 2026-12-05T03:01:29+0100 |
+| Version | 1.1.0-main5bd56ab-SNAPSHOT |
+| Commit | [5bd56abdc](https://github.com/hardwood-hq/hardwood/commit/5bd56abdc2414f43251519b197914a52f73ad1bc) |
+| Run | 2026-12-06T03:01:29+0100 |
 | Machine | n300 ([md02f92f9f202](../machine-epochs/md02f92f9f202.json)) |
-| Duration | 72 min |
+| Duration | 53 min |
 
 Each metric against the median of the series' last 5 nights. The caller share is the CPU time of the thread calling the benchmark against wall time; in bold from 0.8, where that thread hardly waits on Hardwood and wall time misses decode changes that CPU time still shows.
 
 | Benchmark | Contender | Wall | | CPU | | Allocated | | Heap after GC | | Caller share | |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| BinaryScan | hardwoodColumnViews | 214 ms | -1.1 % | 1,596 ms | -1.2 % | 369.9 MiB | +0.0 % | 152.6 MiB | -9.6 % | 0.55 |  |
-| BinaryScan | hardwoodRowStrings | 1,007 ms | +0.3 % | 2,485 ms | +0.6 % | 769.2 MiB | +0.1 % | 251.4 MiB | -13.4 % | **0.96** |  |
-| BloomFilter | hardwoodBloom[absent] | 0.407 ms | +0.9 % | 0.643 ms | +0.3 % | 39.7 KiB | +1.2 % | 71.6 MiB | -0.3 % | 0.66 |  |
-| DictionaryFilter | hardwoodRowIn | 10.1 ms | -0.1 % | 52.4 ms | -0.2 % | 11.5 MiB | -0.8 % | 76.7 MiB | -7.2 % | 0.42 |  |
-| DictionaryFilter | hardwoodRowLtWide | 44.7 ms | +5.0 % | 147 ms | +4.0 % | 33.2 MiB | +1.0 % | 93.1 MiB | -9.3 % | 0.28 |  |
-| Filter | hardwoodDefault[matchAll] | 17.6 ms | -0.1 % | 90.3 ms | +0.4 % | 40.7 MiB | +0.0 % | 84.0 MiB | -1.2 % | **0.81** |  |
-| Filter | hardwoodDefault[selective] | 4.76 ms | -8.5 % | 20.1 ms | -2.1 % | 6.0 MiB | -0.4 % | 73.1 MiB | -3.5 % | 0.36 |  |
-| Filter | hardwoodRowReader[matchAll] | 36.4 ms | -6.0 % | 99.6 ms | -3.7 % | 29.6 MiB | +0.0 % | 107.3 MiB | +41.2 % | **0.92** |  |
-| Filter | hardwoodRowReader[selective] | 6.06 ms | +0.3 % | 20.2 ms | -0.3 % | 5.4 MiB | +0.0 % | 73.9 MiB | -1.7 % | 0.57 |  |
-| FixedSizeListScan | columnFast[768] | 12.3 ms | -0.2 % | 49.8 ms | -0.6 % | 31.8 MiB | -0.0 % | 90.4 MiB | +20.7 % | **0.89** |  |
-| FixedSizeListScan | rowFast[768] | 19.6 ms | -0.1 % | 54.4 ms | +0.4 % | 31.9 MiB | -0.1 % | 91.1 MiB | +0.3 % | **0.95** |  |
-| FlatScan | columnarDrain | 139 ms | -0.3 % | 889 ms | -0.6 % | 541.0 MiB | +0.0 % | 498.0 MiB | +2.3 % | 0.42 |  |
-| FlatScan | hardwoodColumnar | 266 ms | -0.4 % | 1,035 ms | -3.0 % | 608.5 MiB | -0.0 % | 414.8 MiB | +2.5 % | **0.88** |  |
-| FlatScan | hardwoodRowReaderIndexed | 423 ms | -2.6 % | 1,130 ms | +0.0 % | 293.6 MiB | -0.2 % | 631.0 MiB | -63.3 % | **0.93** |  |
-| FloatEncoding | hardwoodRead[ZSTD][ALP] | 32.7 ms | +0.6 % | 145 ms | -1.1 % | 97.3 MiB | -0.0 % | 187.5 MiB | +1.9 % | 0.54 |  |
-| FloatEncoding | hardwoodRead[ZSTD][BYTE_STREAM_SPLIT] | 54 ms | +0.7 % | 279 ms | +1.1 % | 99.3 MiB | -0.0 % | 227.7 MiB | +5.1 % | 0.35 |  |
-| FloatEncoding | hardwoodWrite[ZSTD][ALP] | 98.5 ms | -8.3 % | 607 ms | -6.0 % | 74.3 MiB | -0.3 % | 220.4 MiB | +1.7 % | 0.78 |  |
-| FloatEncoding | hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT] | 195 ms | -1.9 % | 1,235 ms | -2.0 % | 170.7 MiB | +0.0 % | 254.1 MiB | +1.2 % | 0.80 |  |
-| MixedRead | hardwoodColumnIdCity | 12.9 ms |  | 65.3 ms |  | 32.4 MiB |  | 85.9 MiB |  | 0.80 |  |
-| MixedRead | hardwoodColumnIdCityFiltered | 25.7 ms |  | 98.8 ms |  | 44.2 MiB |  | 90.9 MiB |  | **0.91** |  |
-| MixedRead | hardwoodColumnIdTags | 32.5 ms |  | 223 ms |  | 102.2 MiB |  | 129.4 MiB |  | 0.56 |  |
-| MixedRead | hardwoodColumnIdTagsFiltered | 63.5 ms |  | 240 ms |  | 122.7 MiB |  | 125.4 MiB |  | **0.91** |  |
-| MixedRead | hardwoodRowIdCity | 39.2 ms |  | 91.2 ms |  | 29.5 MiB |  | 111.9 MiB |  | **0.95** |  |
-| MixedRead | hardwoodRowIdCityFiltered | 36.2 ms |  | 99.6 ms |  | 29.3 MiB |  | 101.9 MiB |  | **0.94** |  |
-| MixedRead | hardwoodRowIdTags | 135 ms |  | 286 ms |  | 85.1 MiB |  | 115.8 MiB |  | **0.96** |  |
-| MixedRead | hardwoodRowIdTagsFiltered | 99.2 ms |  | 256 ms |  | 85.5 MiB |  | 123.8 MiB |  | **0.94** |  |
-| NarrowScan | hardwoodColumnar | 92.8 ms | -0.2 % | 536 ms | -0.3 % | 268.6 MiB | -0.0 % | 162.3 MiB | +5.7 % | 0.67 |  |
-| NarrowScan | hardwoodRowReaderIndexed | 169 ms | -2.0 % | 570 ms | +0.3 % | 80.6 MiB | +0.1 % | 259.0 MiB | -1.8 % | **0.87** |  |
-| NestedColumnScan | hardwoodColumnReaders | 2,714 ms | +0.3 % | 19,090 ms | +0.6 % | 6.2 GiB | +2.6 % | 224.8 MiB | +0.9 % | 0.31 |  |
-| NestedScan | hardwoodRowReaderTyped | 140 ms | -13.9 % | 364 ms | -10.0 % | 123.9 MiB | -31.4 % | 221.1 MiB | -71.7 % | **0.95** |  |
-| NullableScan | hardwoodColumns[10] | 53.2 ms | -0.1 % | 363 ms | -0.1 % | 126.9 MiB | +0.0 % | 85.9 MiB | -1.5 % | 0.74 |  |
-| NullableScan | hardwoodColumns[50] | 45.2 ms | -0.4 % | 275 ms | -1.0 % | 123.8 MiB | -0.0 % | 100.7 MiB | +1.2 % | **0.89** |  |
-| OneBrc | hardwoodColumnIds | 1,304 ms | -0.8 % | 2,525 ms | -0.2 % | 1.1 GiB | -0.0 % | 143.6 MiB | -2.2 % | **0.99** |  |
-| OneBrc | hardwoodColumnSplits | 493 ms | -0.3 % | 3,589 ms | -0.2 % | 1.1 GiB | -0.0 % | 681.3 MiB | -0.9 % | 0.01 |  |
-| S3Scan | hardwoodFixedSizeBloomLookup | 310 ms | +0.8 % | 115 ms | +2.2 % | 21.6 MiB | +0.1 % |  |  | 0.01 |  |
-| S3Scan | hardwoodLargeBloomLookup | 111 ms | +0.1 % | 57 ms | +11.8 % | 7.2 MiB | -0.1 % | 73.6 MiB | -0.3 % | 0.03 |  |
-| S3Scan | hardwoodMultiFileScan | 490 ms | +1.1 % | 1,143 ms | +3.9 % | 468.4 MiB | +0.1 % | 196.6 MiB | -1.3 % | 0.24 |  |
-| S3Scan | hardwoodProjectedScan | 177 ms | +0.5 % | 280 ms | +5.0 % | 105.6 MiB | +0.0 % | 137.6 MiB | +5.0 % | 0.15 |  |
-| S3Scan | hardwoodRemoteBesideWideRemote | 239 ms | -2.6 % | 698 ms | +2.9 % | 316.0 MiB | -0.0 % | 333.4 MiB | -4.6 % | 0.11 |  |
-| S3Scan | hardwoodWideFilteredScan | 309 ms | -0.5 % | 308 ms | -11.5 % | 39.6 MiB | -0.6 % |  |  | 0.06 |  |
-| TimeWindow | hardwoodColumnFiltered[last25pct] | 14.1 ms | -3.5 % | 73.1 ms | -0.8 % | 27.6 MiB | -0.1 % | 81.9 MiB | -0.5 % | 0.62 |  |
-| TimeWindow | hardwoodRowFiltered[last25pct] | 27.8 ms | +0.8 % | 87.8 ms | +0.6 % | 21.9 MiB | -0.1 % | 75.3 MiB | -18.3 % | **0.82** |  |
-| WideScan | hardwoodColumnar | 342 ms | -2.1 % | 573 ms | -1.1 % | 228.4 MiB | -0.4 % | 495.2 MiB | -1.2 % | 0.76 |  |
-| Write | hardwoodColumnar[ZSTD] | 102 ms | -0.2 % | 415 ms | +1.1 % | 81.6 MiB | +0.1 % | 137.7 MiB | -0.5 % | 0.74 |  |
-| Write | hardwoodRow[ZSTD] | 279 ms | +0.2 % | 602 ms | +0.4 % | 119.7 MiB | -0.0 % |  |  | **0.89** |  |
+| BinaryScan | hardwoodColumnViews | 215 ms | -0.2 % | 1,602 ms | -0.5 % | 369.6 MiB | -0.1 % | 166.1 MiB | +6.6 % | 0.56 |  |
+| BinaryScan | hardwoodRowStrings | 1,003 ms | -0.1 % | 2,470 ms | +0.0 % | 767.4 MiB | -0.1 % | 290.3 MiB | -0.0 % | **0.97** |  |
+| BloomFilter | hardwoodBloom[absent] | 0.405 ms | +0.4 % | 0.642 ms | +0.2 % | 39.5 KiB | +0.6 % | 71.4 MiB | -0.5 % | 0.67 |  |
+| DictionaryFilter | hardwoodRowIn | 10.1 ms | +0.0 % | 52.3 ms | -0.3 % | 11.5 MiB | +0.3 % | 85.8 MiB | +5.3 % | 0.42 |  |
+| DictionaryFilter | hardwoodRowLtWide | 45.3 ms | +6.3 % | 143 ms | +0.9 % | 32.9 MiB | -0.5 % | 103.0 MiB | +2.4 % | 0.28 |  |
+| Filter | hardwoodDefault[matchAll] | 17.6 ms | +0.1 % | 90.3 ms | +0.0 % | 40.7 MiB | -0.1 % | 82.7 MiB | -2.6 % | **0.81** |  |
+| Filter | hardwoodDefault[selective] | 4.66 ms | -6.9 % | 19.9 ms | -3.0 % | 6.0 MiB | -0.2 % | 77.3 MiB | +2.0 % | 0.36 |  |
+| Filter | hardwoodRowReader[matchAll] | 36.4 ms | -5.8 % | 97.9 ms | -4.3 % | 29.6 MiB | -0.1 % | 80.8 MiB | -0.6 % | **0.92** |  |
+| Filter | hardwoodRowReader[selective] | 6.03 ms | -0.5 % | 20 ms | -1.2 % | 5.4 MiB | -0.1 % | 74.9 MiB | +0.0 % | 0.57 |  |
+| FixedSizeListScan | columnFast[768] | 12.3 ms | -0.2 % | 49.6 ms | -0.5 % | 31.8 MiB | -0.0 % | 74.9 MiB | -0.3 % | **0.89** |  |
+| FixedSizeListScan | rowFast[768] | 19.6 ms | -0.1 % | 54.7 ms | +0.7 % | 31.9 MiB | -0.1 % | 90.1 MiB | -1.1 % | **0.95** |  |
+| FlatScan | columnarDrain | 137 ms | -1.5 % | 876 ms | -1.4 % | 541.4 MiB | +0.1 % | 445.0 MiB | -8.9 % | 0.43 |  |
+| FlatScan | hardwoodColumnar | 267 ms | -0.0 % | 1,052 ms | +1.2 % | 608.6 MiB | +0.0 % | 429.0 MiB | +6.1 % | **0.88** |  |
+| FlatScan | hardwoodRowReaderIndexed | 438 ms | +2.6 % | 1,170 ms | +3.5 % | 294.7 MiB | +0.4 % | 1.8 GiB | +123.9 % | **0.93** |  |
+| FloatEncoding | hardwoodRead[ZSTD][ALP] | 32.2 ms | -1.1 % | 148 ms | +1.3 % | 97.2 MiB | -0.1 % | 184.3 MiB | -0.2 % | 0.55 |  |
+| FloatEncoding | hardwoodRead[ZSTD][BYTE_STREAM_SPLIT] | 54.2 ms | +1.1 % | 279 ms | +1.1 % | 99.2 MiB | -0.1 % | 216.9 MiB | +0.1 % | 0.35 |  |
+| FloatEncoding | hardwoodWrite[ZSTD][ALP] | 98.1 ms | -0.4 % | 609 ms | -0.1 % | 74.3 MiB | +0.0 % | 213.4 MiB | -1.5 % | 0.79 |  |
+| FloatEncoding | hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT] | 196 ms | -0.0 % | 1,233 ms | -1.5 % | 170.4 MiB | -0.2 % | 246.5 MiB | -2.9 % | 0.78 |  |
+| MixedRead | hardwoodColumnIdCity | 12.8 ms | -0.2 % | 65.3 ms | +0.0 % | 32.4 MiB | -0.1 % | 86.5 MiB | +0.7 % | **0.81** | not settled |
+| MixedRead | hardwoodColumnIdCityFiltered | 20.2 ms | -21.4 % | 85.4 ms | -13.5 % | 44.2 MiB | -0.0 % | 95.9 MiB | +5.4 % | **0.88** |  |
+| MixedRead | hardwoodColumnIdTags | 26.3 ms | -19.0 % | 170 ms | -23.7 % | 101.6 MiB | -0.6 % | 113.0 MiB | -12.7 % | 0.70 |  |
+| MixedRead | hardwoodColumnIdTagsFiltered | 59.5 ms | -6.3 % | 175 ms | -27.0 % | 122.0 MiB | -0.6 % | 119.1 MiB | -5.1 % | **0.94** |  |
+| MixedRead | hardwoodRowIdCity | 39.9 ms | +1.9 % | 90.8 ms | -0.4 % | 29.6 MiB | +0.1 % | 100.9 MiB | -9.9 % | **0.95** |  |
+| MixedRead | hardwoodRowIdCityFiltered | 36.4 ms | +0.5 % | 92.5 ms | -7.2 % | 29.3 MiB | -0.1 % | 96.5 MiB | -5.3 % | **0.94** |  |
+| MixedRead | hardwoodRowIdTags | 134 ms | -0.8 % | 240 ms | -16.2 % | 83.8 MiB | -1.5 % | 104.6 MiB | -9.7 % | **0.97** |  |
+| MixedRead | hardwoodRowIdTagsFiltered | 97.3 ms | -1.9 % | 201 ms | -21.6 % | 83.4 MiB | -2.4 % | 105.1 MiB | -15.1 % | **0.96** |  |
+| NarrowScan | hardwoodColumnar | 93 ms | +0.1 % | 538 ms | +0.0 % | 268.7 MiB | +0.0 % | 196.3 MiB | +27.8 % | 0.67 |  |
+| NarrowScan | hardwoodRowReaderIndexed | 169 ms | -1.6 % | 570 ms | +0.0 % | 80.4 MiB | -0.2 % | 214.7 MiB | -17.1 % | **0.87** |  |
+| NestedColumnScan | hardwoodColumnReaders | 2,676 ms | -1.1 % | 18,870 ms | -0.6 % | 6.2 GiB | +2.5 % | 223.3 MiB | +0.3 % | 0.30 |  |
+| NestedScan | hardwoodRowReaderTyped | 136 ms | -15.2 % | 349 ms | -12.8 % | 120.5 MiB | -30.3 % | 383.1 MiB | -51.0 % | **0.95** |  |
+| NullableScan | hardwoodColumns[10] | 53.2 ms | +0.0 % | 361 ms | -0.4 % | 126.8 MiB | -0.0 % | 88.8 MiB | +2.3 % | 0.74 |  |
+| NullableScan | hardwoodColumns[50] | 45.3 ms | -0.1 % | 277 ms | -0.3 % | 123.7 MiB | -0.1 % | 107.3 MiB | +6.6 % | **0.89** |  |
+| OneBrc | hardwoodColumnIds | 1,307 ms | -0.6 % | 2,528 ms | -0.1 % | 1.1 GiB | -0.0 % | 144.6 MiB | -1.5 % | **0.99** |  |
+| OneBrc | hardwoodColumnSplits | 493 ms | -0.1 % | 3,600 ms | +0.2 % | 1.1 GiB | -0.0 % | 893.4 MiB | +29.9 % | 0.01 |  |
+| S3Scan | hardwoodFixedSizeBloomLookup | 305 ms | -0.9 % | 155 ms | +37.8 % | 21.7 MiB | +0.4 % |  |  | 0.01 |  |
+| S3Scan | hardwoodLargeBloomLookup | 113 ms | +1.9 % | 53 ms | +3.9 % | 7.2 MiB | -0.2 % | 73.8 MiB | +0.3 % | 0.03 |  |
+| S3Scan | hardwoodMultiFileScan | 496 ms | +2.3 % | 1,110 ms | +0.9 % | 468.2 MiB | +0.1 % | 190.6 MiB | -3.0 % | 0.23 |  |
+| S3Scan | hardwoodProjectedScan | 175 ms | -0.2 % | 273 ms | +0.6 % | 105.5 MiB | +0.0 % | 128.5 MiB | -4.2 % | 0.15 |  |
+| S3Scan | hardwoodRemoteBesideWideRemote | 247 ms | +1.0 % | 642 ms | -8.0 % | 316.0 MiB | +0.0 % | 268.0 MiB | -23.3 % | 0.11 |  |
+| S3Scan | hardwoodWideFilteredScan | 308 ms | -0.8 % | 315 ms | -8.0 % | 39.6 MiB | -0.3 % |  |  | 0.06 |  |
+| TimeWindow | hardwoodColumnFiltered[last25pct] | 14 ms | -4.0 % | 70.7 ms | -3.6 % | 27.6 MiB | -0.1 % | 84.9 MiB | +3.3 % | 0.63 |  |
+| TimeWindow | hardwoodRowFiltered[last25pct] | 27.5 ms | -0.4 % | 87.6 ms | +0.0 % | 21.8 MiB | -0.5 % | 90.8 MiB | -1.5 % | **0.82** |  |
+| WideScan | hardwoodColumnar | 352 ms | +1.1 % | 580 ms | +1.2 % | 224.1 MiB | -2.2 % | 556.1 MiB | +11.0 % | 0.76 |  |
+| Write | hardwoodColumnar[ZSTD] | 102 ms | +0.3 % | 409 ms | -0.2 % | 81.5 MiB | -0.0 % | 140.1 MiB | +1.3 % | 0.75 |  |
+| Write | hardwoodRow[ZSTD] | 281 ms | +0.8 % | 618 ms | +2.5 % | 119.6 MiB | -0.0 % |  |  | **0.89** |  |
 
 ## Change points
 
 Found tonight: a regression at a commit a night measured, a contender unstable when it has not settled for 3 nights in a row, history at a commit only a backfill measured, and improvements.
 
-- **improvement** NestedScanBenchmark.hardwoodRowReaderTyped: wall_ms -13.6 % from c44bfa9db to 163e440df
+- **improvement** MixedReadBenchmark.hardwoodColumnIdCityFiltered: cpu_ms -41.3 % from c37196860 to c44bfa9db
+- **improvement** MixedReadBenchmark.hardwoodRowIdCity: alloc_bytes -74.7 %, cpu_ms -47.2 % from 29c1af9c1 to c37196860
+- **improvement** MixedReadBenchmark.hardwoodRowIdCityFiltered: wall_ms -29.0 % from c44bfa9db to 163e440df
+- **improvement** MixedReadBenchmark.hardwoodRowIdTagsFiltered: wall_ms -39.8 % from c44bfa9db to 163e440df
