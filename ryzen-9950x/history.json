@@ -1966,9 +1966,109 @@
       "status": "improvement",
       "test": "WriteBenchmark.hardwoodRow[ZSTD]@e641ad6953670@mecc9f7d072ac",
       "version": "1.1.0-main0aa8440-SNAPSHOT"
+    },
+    {
+      "before_commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+      "before_version": "1.0.0.Final",
+      "benchmark": "NestedScanBenchmark",
+      "commit": "fe06a5d09d299c20c21823692c574edfdf780189",
+      "contender": "hardwoodRowReaderGeneric",
+      "epoch": "e86fbc207e8a2",
+      "file": "series/mecc9f7d072ac/NestedScanBenchmark/hardwoodRowReaderGeneric@e86fbc207e8a2.csv",
+      "found": "2026-12-14",
+      "id": "NestedScanBenchmark.hardwoodRowReaderGeneric@e86fbc207e8a2@mecc9f7d072ac@improvement@fe06a5d09",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 151.568667,
+          "before": 577.897,
+          "percent": -73.77,
+          "pvalue": 6.9e-05
+        }
+      },
+      "script": "nested",
+      "status": "improvement",
+      "test": "NestedScanBenchmark.hardwoodRowReaderGeneric@e86fbc207e8a2@mecc9f7d072ac",
+      "version": "1.1.0.Beta1"
+    },
+    {
+      "before_commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "before_version": "1.1.0.CR1",
+      "benchmark": "NestedScanBenchmark",
+      "commit": "8b72a5e4ce509be66bf48391fd631ecce4f0abda",
+      "contender": "hardwoodRowReaderGeneric",
+      "epoch": "e86fbc207e8a2",
+      "file": "series/mecc9f7d072ac/NestedScanBenchmark/hardwoodRowReaderGeneric@e86fbc207e8a2.csv",
+      "found": "2026-12-14",
+      "id": "NestedScanBenchmark.hardwoodRowReaderGeneric@e86fbc207e8a2@mecc9f7d072ac@improvement@8b72a5e4c",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 112.2345,
+          "before": 151.568667,
+          "percent": -25.95,
+          "pvalue": 0.000498
+        }
+      },
+      "script": "nested",
+      "status": "improvement",
+      "test": "NestedScanBenchmark.hardwoodRowReaderGeneric@e86fbc207e8a2@mecc9f7d072ac",
+      "version": "1.1.0-main8b72a5e-SNAPSHOT"
+    },
+    {
+      "before_commit": "cb41af6d068792dc1c2bcd43ca7afbffa190aa36",
+      "before_version": "1.0.0.Final",
+      "benchmark": "NestedScanBenchmark",
+      "commit": "fe06a5d09d299c20c21823692c574edfdf780189",
+      "contender": "hardwoodRowReaderTyped",
+      "epoch": "ef2c27898f470",
+      "file": "series/mecc9f7d072ac/NestedScanBenchmark/hardwoodRowReaderTyped@ef2c27898f470.csv",
+      "found": "2026-12-14",
+      "id": "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@mecc9f7d072ac@improvement@fe06a5d09",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 145.016667,
+          "before": 545.163,
+          "percent": -73.4,
+          "pvalue": 7.4e-05
+        }
+      },
+      "script": "nested",
+      "status": "improvement",
+      "test": "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@mecc9f7d072ac",
+      "version": "1.1.0.Beta1"
+    },
+    {
+      "before_commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "before_version": "1.1.0.CR1",
+      "benchmark": "NestedScanBenchmark",
+      "commit": "8b72a5e4ce509be66bf48391fd631ecce4f0abda",
+      "contender": "hardwoodRowReaderTyped",
+      "epoch": "ef2c27898f470",
+      "file": "series/mecc9f7d072ac/NestedScanBenchmark/hardwoodRowReaderTyped@ef2c27898f470.csv",
+      "found": "2026-12-14",
+      "id": "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@mecc9f7d072ac@improvement@8b72a5e4c",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "wall_ms": {
+          "after": 110.4155,
+          "before": 145.016667,
+          "percent": -23.86,
+          "pvalue": 0.00067
+        }
+      },
+      "script": "nested",
+      "status": "improvement",
+      "test": "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@mecc9f7d072ac",
+      "version": "1.1.0-main8b72a5e-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-14T03:50:05Z",
+  "generated": "2026-12-14T03:50:11Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
