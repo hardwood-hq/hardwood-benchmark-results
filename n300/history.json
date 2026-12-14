@@ -2786,7 +2786,7 @@
       "file": "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodRead[ZSTD][ALP]@ec2994a9b5a47.csv",
       "found": "2026-12-14",
       "id": "FloatEncodingBenchmark.hardwoodRead[ZSTD][ALP]@ec2994a9b5a47@md02f92f9f202@regression@a8cec26ae",
-      "issue": "",
+      "issue": "https://github.com/hardwood-hq/hardwood/issues/2127#issuecomment-7691449520",
       "kind": "regression",
       "machine": "md02f92f9f202",
       "metrics": {
@@ -2902,7 +2902,7 @@
       "version": "1.1.0-maina8cec26-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-14T06:25:59Z",
+  "generated": "2026-12-14T07:49:31Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
