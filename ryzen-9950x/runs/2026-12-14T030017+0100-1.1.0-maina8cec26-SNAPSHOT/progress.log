@@ -1,0 +1,35 @@
+gate filter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  filter  exit 0  412s
+gate bloom: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  bloom  exit 0  100s
+gate window: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  window  exit 0  98s
+gate dictfilter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  dictfilter  exit 0  116s
+gate 1brc: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  1brc  exit 0  217s
+gate binary: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  binary  exit 0  91s
+gate nullable: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  nullable  exit 0  87s
+gate mixed: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  mixed  exit 0  321s
+gate nested: passed against 1.1.0-maina8cec26-SNAPSHOT  66s
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  nested  exit 0  136s
+gate nested-columns: passed against 1.1.0-maina8cec26-SNAPSHOT  66s
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  nested-columns  exit 0  90s
+gate flat: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  flat  exit 0  313s
+gate narrow: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  narrow  exit 0  133s
+gate wide: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  wide  exit 0  909s
+gate fixedlist: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  fixedlist  exit 0  93s
+gate write: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  write  exit 0  58s
+gate encodings: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  encodings  exit 0  244s
+gate s3: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-maina8cec26-SNAPSHOT  s3  exit 0  310s
+total 3861s
