@@ -384,6 +384,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "NestedScanBenchmark.hardwoodRowReaderGeneric@e86fbc207e8a2@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderGeneric@e86fbc207e8a2.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "NestedScanBenchmark.hardwoodRowReaderTyped@e5a9663f26b64@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5a9663f26b64.csv"
@@ -399,6 +411,18 @@ tests:
   "NestedScanBenchmark.hardwoodRowReaderTyped@e5fa5c60b48e2@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@e5fa5c60b48e2.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/NestedScanBenchmark/hardwoodRowReaderTyped@ef2c27898f470.csv"
     time_column: time
     attributes: [commit, version]
     metrics:

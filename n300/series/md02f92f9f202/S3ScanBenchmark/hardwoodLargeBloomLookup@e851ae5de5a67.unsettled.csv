@@ -1,0 +1,2 @@
+time,commit,version,run,schema,verdict,wall_ms,wall_spread_pct,wall_forks_ms,cpu_ms,jit_ms,gc_ms,alloc_bytes,live_bytes,caller_ms
+2026-12-13T22:38:57+01:00,a8cec26aee42a579c616d3b401c76bce9742b1c4,1.1.0-maina8cec26-SNAPSHOT,2026-12-14T03:02:11+0100,1,not settled,112.624,2.26,114.543;112.624;109.445,53,16.6667,0,7.52957e+06,7.7433e+07,3.10708

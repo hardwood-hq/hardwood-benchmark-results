@@ -1,0 +1,5 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	FilterBenchmark	hardwoodDefault[selective]	4.727	-	-
+unpinned	FilterBenchmark	hardwoodDefault[matchAll]	17.385	-	-
+unpinned	FilterBenchmark	hardwoodRowReader[selective]	6.071	-	-
+unpinned	FilterBenchmark	hardwoodRowReader[matchAll]	36.413	-	-
