@@ -1,0 +1,35 @@
+gate filter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  filter  exit 0  412s
+gate bloom: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  bloom  exit 0  100s
+gate window: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  window  exit 0  99s
+gate dictfilter: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  dictfilter  exit 0  117s
+gate 1brc: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  1brc  exit 0  216s
+gate binary: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  binary  exit 0  92s
+gate nullable: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  nullable  exit 0  86s
+gate mixed: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  mixed  exit 0  322s
+gate nested: passed before for these sources (1.1.0-maina8cec26-SNAPSHOT 2026-12-14)
+round 1/1  1.1.0-main714f483-SNAPSHOT  nested  exit 0  139s
+gate nested-columns: passed before for these sources (1.1.0-maina8cec26-SNAPSHOT 2026-12-14)
+round 1/1  1.1.0-main714f483-SNAPSHOT  nested-columns  exit 0  86s
+gate flat: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  flat  exit 0  314s
+gate narrow: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  narrow  exit 0  134s
+gate wide: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  wide  exit 0  56s
+gate fixedlist: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  fixedlist  exit 0  93s
+gate write: passed against 1.1.0-main714f483-SNAPSHOT  2s
+round 1/1  1.1.0-main714f483-SNAPSHOT  write  exit 0  91s
+gate encodings: passed before for these sources (1.1.0-q58a695f-SNAPSHOT 2026-12-04)
+round 1/1  1.1.0-main714f483-SNAPSHOT  encodings  exit 0  243s
+gate s3: passed against 1.1.0-main714f483-SNAPSHOT  29s
+round 1/1  1.1.0-main714f483-SNAPSHOT  s3  exit 0  309s
+total 2941s
