@@ -1,0 +1,14 @@
+rows	500000
+bytes.SNAPPY	9738642
+bytes.ZSTD	6558278
+bytes.taxi-SNAPPY	20088226
+bytes.taxi-ZSTD	15733267
+fixture	
+fixture.hardwoodColumnarTaxi[SNAPPY]	yellow_tripdata_2025-01.parquet:59158238
+fixture.hardwoodColumnarTaxi[ZSTD]	yellow_tripdata_2025-01.parquet:59158238
+java	Java 25.0.4 (Eclipse Adoptium)
+hardwood	1.1.0.Beta1 (fe06a5d)
+simd	scalar
+threads	8 (default)
+machine	Intel(R) Core(TM) i3-N300 (8 cores)
+preset	regression

@@ -2791,7 +2791,7 @@
       "version": "1.1.0.Beta1"
     }
   ],
-  "generated": "2026-12-15T03:19:48Z",
+  "generated": "2026-12-15T03:22:28Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
@@ -4403,7 +4403,7 @@
       "benchmark": "WriteBenchmark",
       "contender": "hardwoodColumnarTaxi[ZSTD]",
       "epoch": "ed92c54dce8a7",
-      "file": null,
+      "file": "series/md02f92f9f202/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7.csv",
       "machine": "md02f92f9f202",
       "script": "write",
       "unsettled": "series/md02f92f9f202/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7.unsettled.csv"
