@@ -2060,5 +2060,30 @@
     "status": "improvement",
     "test": "NestedScanBenchmark.hardwoodRowReaderTyped@ef2c27898f470@mecc9f7d072ac",
     "version": "1.1.0-main8b72a5e-SNAPSHOT"
+  },
+  {
+    "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+    "before_version": "1.1.0.Beta2",
+    "benchmark": "WriteBenchmark",
+    "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+    "contender": "hardwoodColumnarTaxi[ZSTD]",
+    "epoch": "ed92c54dce8a7",
+    "file": "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7.csv",
+    "found": "2026-12-15",
+    "id": "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7@mecc9f7d072ac@improvement@c37196860",
+    "kind": "improvement",
+    "machine": "mecc9f7d072ac",
+    "metrics": {
+      "wall_ms": {
+        "after": 64.456033,
+        "before": 517.569,
+        "percent": -87.55,
+        "pvalue": 0.000148
+      }
+    },
+    "script": "write",
+    "status": "improvement",
+    "test": "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7@mecc9f7d072ac",
+    "version": "1.1.0.CR1"
   }
 ]
