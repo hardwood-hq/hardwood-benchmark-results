@@ -1,0 +1,35 @@
+gate filter: passed against 1.1.0-maind2473fa-SNAPSHOT  95s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  filter  exit 0  414s
+gate bloom: passed against 1.1.0-maind2473fa-SNAPSHOT  22s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  bloom  exit 0  104s
+gate window: passed against 1.1.0-maind2473fa-SNAPSHOT  6s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  window  exit 0  107s
+gate dictfilter: passed against 1.1.0-maind2473fa-SNAPSHOT  10s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  dictfilter  exit 0  124s
+gate 1brc: passed against 1.1.0-maind2473fa-SNAPSHOT  15s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed against 1.1.0-maind2473fa-SNAPSHOT  9s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  binary  exit 0  114s
+gate nullable: passed against 1.1.0-maind2473fa-SNAPSHOT  8s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  nullable  exit 0  94s
+gate mixed: passed against 1.1.0-maind2473fa-SNAPSHOT  7s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  mixed  exit 0  350s
+gate nested: passed against 1.1.0-maind2473fa-SNAPSHOT  299s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  nested  exit 0  173s
+gate nested-columns: passed against 1.1.0-maind2473fa-SNAPSHOT  301s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  nested-columns  exit 0  130s
+gate flat: passed against 1.1.0-maind2473fa-SNAPSHOT  392s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  flat  exit 0  356s
+gate narrow: passed against 1.1.0-maind2473fa-SNAPSHOT  6s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  narrow  exit 0  145s
+gate wide: passed against 1.1.0-maind2473fa-SNAPSHOT  9s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  wide  exit 0  71s
+gate fixedlist: passed against 1.1.0-maind2473fa-SNAPSHOT  6s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed against 1.1.0-maind2473fa-SNAPSHOT  8s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  write  exit 0  120s
+gate encodings: passed against 1.1.0-maind2473fa-SNAPSHOT  6s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  encodings  exit 0  277s
+gate s3: passed against 1.1.0-maind2473fa-SNAPSHOT  15s
+round 1/1  1.1.0-maind2473fa-SNAPSHOT  s3  exit 0  361s
+total 4485s

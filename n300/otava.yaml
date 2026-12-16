@@ -216,6 +216,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "FloatEncodingBenchmark.hardwoodRead[ZSTD][ALP]@eca9e44e2a51a@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodRead[ZSTD][ALP]@eca9e44e2a51a.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "FloatEncodingBenchmark.hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e1835d93d9859@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@e1835d93d9859.csv"
@@ -228,9 +240,45 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "FloatEncodingBenchmark.hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@eb231e21740ae@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodRead[ZSTD][BYTE_STREAM_SPLIT]@eb231e21740ae.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e49097b4a5400@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e49097b4a5400.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e9b67ac007826@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e9b67ac007826.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "FloatEncodingBenchmark.hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@e6830ff921114@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@e6830ff921114.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
@@ -612,9 +660,33 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "WriteBenchmark.hardwoodColumnar[ZSTD]@eb6dba500105a@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/WriteBenchmark/hardwoodColumnar[ZSTD]@eb6dba500105a.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "WriteBenchmark.hardwoodRow[ZSTD]@e641ad6953670@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/WriteBenchmark/hardwoodRow[ZSTD]@e641ad6953670.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "WriteBenchmark.hardwoodRow[ZSTD]@ed1a5962077fc@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/WriteBenchmark/hardwoodRow[ZSTD]@ed1a5962077fc.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
