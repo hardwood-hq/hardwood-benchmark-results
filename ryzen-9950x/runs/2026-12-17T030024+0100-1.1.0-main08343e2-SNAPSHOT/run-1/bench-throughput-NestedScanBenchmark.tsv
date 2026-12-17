@@ -1,0 +1,3 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	NestedScanBenchmark	hardwoodRowReaderGeneric	102.682	0.974	128.6
+unpinned	NestedScanBenchmark	hardwoodRowReaderTyped	106.290	0.941	124.2
