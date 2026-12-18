@@ -1,0 +1,14 @@
+rows	500000
+bytes.SNAPPY	9752106
+bytes.ZSTD	6554552
+bytes.taxi-SNAPPY	19992186
+bytes.taxi-ZSTD	15648642
+fixture	
+fixture.hardwoodColumnarTaxi[SNAPPY]	yellow_tripdata_2025-01.parquet:59158238
+fixture.hardwoodColumnarTaxi[ZSTD]	yellow_tripdata_2025-01.parquet:59158238
+java	Java 25.0.5.1 (Eclipse Adoptium)
+hardwood	1.1.0-mainbbed492-SNAPSHOT (bbed492)
+simd	scalar
+threads	16 (default)
+machine	AMD Ryzen 9 9950X 16-Core Processor (16 cores)
+preset	regression
