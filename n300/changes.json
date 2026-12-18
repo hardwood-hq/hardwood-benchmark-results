@@ -3558,6 +3558,7 @@
     "file": "series/md02f92f9f202/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ecbe888692229.csv",
     "found": "2026-12-18",
     "id": "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ecbe888692229@md02f92f9f202@unstable@2026-12-16",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2200",
     "kind": "unstable",
     "machine": "md02f92f9f202",
     "metrics": {},
