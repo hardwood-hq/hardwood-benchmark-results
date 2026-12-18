@@ -1,0 +1,9 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	MixedReadBenchmark	hardwoodColumnIdCity	12.677	-	-
+unpinned	MixedReadBenchmark	hardwoodColumnIdCityFiltered	20.222	-	-
+unpinned	MixedReadBenchmark	hardwoodColumnIdTags	25.984	-	-
+unpinned	MixedReadBenchmark	hardwoodColumnIdTagsFiltered	59.592	-	-
+unpinned	MixedReadBenchmark	hardwoodRowIdCity	39.935	-	-
+unpinned	MixedReadBenchmark	hardwoodRowIdCityFiltered	36.477	-	-
+unpinned	MixedReadBenchmark	hardwoodRowIdTags	133.744	-	-
+unpinned	MixedReadBenchmark	hardwoodRowIdTagsFiltered	97.260	-	-
