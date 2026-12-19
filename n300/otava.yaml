@@ -636,9 +636,33 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@e98079164d7a4@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@e98079164d7a4.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "WriteBenchmark.hardwoodColumnar[ZSTD]@e763171eb897e@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/WriteBenchmark/hardwoodColumnar[ZSTD]@e763171eb897e.csv"
     time_column: time
     attributes: [commit, version]
     metrics:

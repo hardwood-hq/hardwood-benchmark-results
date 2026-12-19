@@ -1,0 +1,35 @@
+gate filter: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  filter  exit 0  462s
+gate bloom: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  bloom  exit 0  104s
+gate window: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  window  exit 0  106s
+gate dictfilter: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  dictfilter  exit 0  124s
+gate 1brc: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  binary  exit 0  112s
+gate nullable: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  nullable  exit 0  94s
+gate mixed: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  mixed  exit 0  349s
+gate nested: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  nested  exit 0  173s
+gate nested-columns: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  nested-columns  exit 0  121s
+gate flat: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  flat  exit 0  355s
+gate narrow: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  wide  exit 0  71s
+gate fixedlist: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed against 1.1.0-main271778e-SNAPSHOT  8s
+round 1/1  1.1.0-main271778e-SNAPSHOT  write  exit 0  178s
+gate encodings: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  encodings  exit 0  279s
+gate s3: passed before for these sources (1.1.0-maind2473fa-SNAPSHOT 2026-12-16)
+round 1/1  1.1.0-main271778e-SNAPSHOT  s3  exit 0  361s
+total 3378s
