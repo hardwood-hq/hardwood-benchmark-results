@@ -1,0 +1,30 @@
+{
+  "code": {
+    "BenchContext#create": "790af74b017f",
+    "MemoryOutputFile": "e23b4a6e7246",
+    "TaxiColumns": "0343342c724d",
+    "TaxiWriteState": "53097824b791",
+    "WriteBenchmark#config": "948a87e1dc3c",
+    "WriteBenchmark#writeTaxi": "8a89b1797df1",
+    "WriteBenchmark.PAGE_TARGET_BYTES": "13001b33319c",
+    "WriteBenchmark.ROW_GROUP_TARGET_BYTES": "626bce421777",
+    "WriteBenchmark.codec": "947cd7187e96",
+    "WriteBenchmark.config": "b68414140137",
+    "WriteBenchmark.out": "71db81f36db8",
+    "WriteBenchmark.schema": "fd9f260fb1a4",
+    "WriteFixture#schema": "f43b6a864f42",
+    "WriteFixture.fare": "16cfc2933176",
+    "WriteFixture.id": "907ab862b103",
+    "WriteFixture.vendor": "0d33d792d670"
+  },
+  "common": "--warmup 3 --meas 3 --time 1 --forks 3",
+  "fixture": {
+    "yellow_tripdata_2025-01.parquet": "5.92e+07"
+  },
+  "method": "public long hardwoodColumnarTaxi(TaxiWriteState taxi) throws IOException { writeTaxi(out, taxi.data, taxi.schema, config); return out.position(); }",
+  "params": [
+    "{\"codec\": \"ZSTD\"}"
+  ],
+  "preset": "--rows 500000 --codec ZSTD --warmup 12",
+  "script": "write"
+}

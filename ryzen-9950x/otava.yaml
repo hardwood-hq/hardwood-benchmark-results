@@ -588,6 +588,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@e98079164d7a4@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@e98079164d7a4.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ecbe888692229@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ecbe888692229.csv"
@@ -603,6 +615,18 @@ tests:
   "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnarTaxi[ZSTD]@ed92c54dce8a7.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "WriteBenchmark.hardwoodColumnar[ZSTD]@e763171eb897e@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodColumnar[ZSTD]@e763171eb897e.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
@@ -651,6 +675,18 @@ tests:
   "WriteBenchmark.hardwoodRow[ZSTD]@ed1a5962077fc@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodRow[ZSTD]@ed1a5962077fc.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "WriteBenchmark.hardwoodRow[ZSTD]@edb590b2e693c@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodRow[ZSTD]@edb590b2e693c.csv"
     time_column: time
     attributes: [commit, version]
     metrics:

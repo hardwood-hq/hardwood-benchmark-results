@@ -1,0 +1,2 @@
+time,commit,version,run,schema,verdict,wall_ms,wall_spread_pct,wall_forks_ms,cpu_ms,jit_ms,gc_ms,alloc_bytes,live_bytes,caller_ms
+2026-12-18T22:05:22Z,271778eefef5dbe0777d205f3cadecbbba4e3080,1.1.0-main271778e-SNAPSHOT,2026-12-19T03:00:16+0100,1,,65.31,0.598,65.31;65.5145;64.7327,398.125,1.125,0.5625,1.41561e+08,4.44832e+08,36.5167
