@@ -1,0 +1,4 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	WriteBenchmark	hardwoodColumnar[ZSTD]	97.463	-	-
+unpinned	WriteBenchmark	hardwoodColumnarTaxi[ZSTD]	270.567	-	-
+unpinned	WriteBenchmark	hardwoodRow[ZSTD]	236.746	-	-

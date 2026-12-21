@@ -720,3 +720,15 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "WriteBenchmark.hardwoodRow[ZSTD]@edb590b2e693c@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/WriteBenchmark/hardwoodRow[ZSTD]@edb590b2e693c.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
