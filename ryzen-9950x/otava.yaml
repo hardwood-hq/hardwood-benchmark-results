@@ -264,6 +264,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdCity@e9af79f435686@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCity@e9af79f435686.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "MixedReadBenchmark.hardwoodColumnIdCity@ebf28556793fa@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCity@ebf28556793fa.csv"
@@ -279,6 +291,18 @@ tests:
   "MixedReadBenchmark.hardwoodColumnIdCityFiltered@e61d0c1b6a00f@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCityFiltered@e61d0c1b6a00f.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "MixedReadBenchmark.hardwoodColumnIdCityFiltered@ec356e1e99e88@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCityFiltered@ec356e1e99e88.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
@@ -435,6 +459,30 @@ tests:
   "NullableScanBenchmark.hardwoodColumns[10]@e5a7e99df2cfb@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/NullableScanBenchmark/hardwoodColumns[10]@e5a7e99df2cfb.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NullableScanBenchmark.hardwoodColumns[10]@e61daa98c1bb7@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/NullableScanBenchmark/hardwoodColumns[10]@e61daa98c1bb7.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "NullableScanBenchmark.hardwoodColumns[50]@e70ecd7fe95d9@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/NullableScanBenchmark/hardwoodColumns[50]@e70ecd7fe95d9.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
@@ -663,6 +711,18 @@ tests:
   "WriteBenchmark.hardwoodRow[ZSTD]@e641ad6953670@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodRow[ZSTD]@e641ad6953670.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "WriteBenchmark.hardwoodRow[ZSTD]@e8ac69f6bae14@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/WriteBenchmark/hardwoodRow[ZSTD]@e8ac69f6bae14.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
