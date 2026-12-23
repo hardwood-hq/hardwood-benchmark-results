@@ -3857,6 +3857,7 @@
     "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodMultiFileScan@e5714553b017d.csv",
     "found": "2026-12-23",
     "id": "S3ScanBenchmark.hardwoodMultiFileScan@e5714553b017d@md02f92f9f202@regression@1ce84bf4b",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2257",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
