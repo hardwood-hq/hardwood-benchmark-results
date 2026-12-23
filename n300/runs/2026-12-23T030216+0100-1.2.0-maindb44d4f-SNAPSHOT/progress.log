@@ -1,0 +1,35 @@
+gate filter: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  filter  exit 0  462s
+gate bloom: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  bloom  exit 0  105s
+gate window: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  window  exit 0  106s
+gate dictfilter: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  dictfilter  exit 0  124s
+gate 1brc: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  1brc  exit 0  232s
+gate binary: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  binary  exit 0  115s
+gate nullable: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  nullable  exit 0  137s
+gate mixed: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  mixed  exit 0  398s
+gate nested: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  nested  exit 0  170s
+gate nested-columns: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  nested-columns  exit 0  122s
+gate flat: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  flat  exit 0  352s
+gate narrow: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  wide  exit 0  71s
+gate fixedlist: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  write  exit 0  187s
+gate encodings: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  encodings  exit 0  279s
+gate s3: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-maindb44d4f-SNAPSHOT  s3  exit 0  361s
+total 3467s
