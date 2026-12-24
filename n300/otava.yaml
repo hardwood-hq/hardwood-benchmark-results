@@ -648,6 +648,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/ScatteredFilterBenchmark/hardwoodColumns@e7da5f916ba61.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "TimeWindowBenchmark.hardwoodColumnFiltered[last25pct]@e3077579faf4f@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/TimeWindowBenchmark/hardwoodColumnFiltered[last25pct]@e3077579faf4f.csv"
