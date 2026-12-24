@@ -3503,9 +3503,71 @@
       "status": "improvement",
       "test": "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@e98079164d7a4@md02f92f9f202",
       "version": "1.1.0-main6649816-SNAPSHOT"
+    },
+    {
+      "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "before_version": "1.1.0.Beta2",
+      "benchmark": "ScatteredFilterBenchmark",
+      "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "contender": "hardwoodColumns",
+      "epoch": "e7da5f916ba61",
+      "file": "series/md02f92f9f202/ScatteredFilterBenchmark/hardwoodColumns@e7da5f916ba61.csv",
+      "found": "2026-12-24",
+      "id": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@md02f92f9f202@improvement@c37196860",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "alloc_bytes": {
+          "after": 297945750.0,
+          "before": 574712333.333333,
+          "percent": -48.16,
+          "pvalue": 0.0
+        },
+        "cpu_ms": {
+          "after": 1016.0,
+          "before": 1436.663333,
+          "percent": -29.28,
+          "pvalue": 3e-06
+        },
+        "wall_ms": {
+          "after": 134.5658,
+          "before": 398.409,
+          "percent": -66.22,
+          "pvalue": 0.0
+        }
+      },
+      "script": "scattered",
+      "status": "improvement",
+      "test": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@md02f92f9f202",
+      "version": "1.1.0.CR1"
+    },
+    {
+      "before_commit": "db44d4fd0be1608f14b680cfb86392b3536d2513",
+      "before_version": "1.2.0-maindb44d4f-SNAPSHOT",
+      "benchmark": "ScatteredFilterBenchmark",
+      "commit": "495da97b3ec46b7a19b8db2aadba663712e4fb43",
+      "contender": "hardwoodColumns",
+      "epoch": "e7da5f916ba61",
+      "file": "series/md02f92f9f202/ScatteredFilterBenchmark/hardwoodColumns@e7da5f916ba61.csv",
+      "found": "2026-12-24",
+      "id": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@md02f92f9f202@improvement@495da97b3",
+      "kind": "improvement",
+      "machine": "md02f92f9f202",
+      "metrics": {
+        "alloc_bytes": {
+          "after": 28478400.0,
+          "before": 297945750.0,
+          "percent": -90.44,
+          "pvalue": 0.0
+        }
+      },
+      "script": "scattered",
+      "status": "improvement",
+      "test": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@md02f92f9f202",
+      "version": "1.2.0-main495da97-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-24T03:19:07Z",
+  "generated": "2026-12-24T03:19:47Z",
   "machine_epochs": {
     "md02f92f9f202": {
       "cores": 8,
