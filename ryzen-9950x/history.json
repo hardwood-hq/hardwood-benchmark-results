@@ -2289,9 +2289,83 @@
       "status": "improvement",
       "test": "WriteBenchmark.hardwoodColumnarTaxi[ZSTD]@e98079164d7a4@mecc9f7d072ac",
       "version": "1.1.0-main6649816-SNAPSHOT"
+    },
+    {
+      "before_commit": "29c1af9c1a061d52e8f2b18c22d4ec8cba0e84ef",
+      "before_version": "1.1.0.Beta2",
+      "benchmark": "ScatteredFilterBenchmark",
+      "commit": "c371968606d40e8f3db260bc8b71b6112ab41336",
+      "contender": "hardwoodColumns",
+      "epoch": "e7da5f916ba61",
+      "file": "series/mecc9f7d072ac/ScatteredFilterBenchmark/hardwoodColumns@e7da5f916ba61.csv",
+      "found": "2026-12-24",
+      "id": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@mecc9f7d072ac@improvement@c37196860",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "alloc_bytes": {
+          "after": 299144000.0,
+          "before": 576706333.333333,
+          "percent": -48.13,
+          "pvalue": 0.0
+        },
+        "cpu_ms": {
+          "after": 310.90275,
+          "before": 432.083333,
+          "percent": -28.05,
+          "pvalue": 2.7e-05
+        },
+        "wall_ms": {
+          "after": 22.7561,
+          "before": 130.927,
+          "percent": -82.62,
+          "pvalue": 0.0
+        }
+      },
+      "script": "scattered",
+      "status": "improvement",
+      "test": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@mecc9f7d072ac",
+      "version": "1.1.0.CR1"
+    },
+    {
+      "before_commit": "db44d4fd0be1608f14b680cfb86392b3536d2513",
+      "before_version": "1.2.0-maindb44d4f-SNAPSHOT",
+      "benchmark": "ScatteredFilterBenchmark",
+      "commit": "495da97b3ec46b7a19b8db2aadba663712e4fb43",
+      "contender": "hardwoodColumns",
+      "epoch": "e7da5f916ba61",
+      "file": "series/mecc9f7d072ac/ScatteredFilterBenchmark/hardwoodColumns@e7da5f916ba61.csv",
+      "found": "2026-12-24",
+      "id": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@mecc9f7d072ac@improvement@495da97b3",
+      "kind": "improvement",
+      "machine": "mecc9f7d072ac",
+      "metrics": {
+        "alloc_bytes": {
+          "after": 61352000.0,
+          "before": 299144000.0,
+          "percent": -79.49,
+          "pvalue": 0.0
+        },
+        "cpu_ms": {
+          "after": 267.547,
+          "before": 310.90275,
+          "percent": -13.95,
+          "pvalue": 0.000115
+        },
+        "wall_ms": {
+          "after": 19.28,
+          "before": 22.7561,
+          "percent": -15.28,
+          "pvalue": 0.000591
+        }
+      },
+      "script": "scattered",
+      "status": "improvement",
+      "test": "ScatteredFilterBenchmark.hardwoodColumns@e7da5f916ba61@mecc9f7d072ac",
+      "version": "1.2.0-main495da97-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-24T03:03:11Z",
+  "generated": "2026-12-24T03:03:20Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
