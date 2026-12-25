@@ -576,6 +576,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "S3ScanBenchmark.hardwoodFixedSizeBloomLookup@e5c71ff23e381@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodFixedSizeBloomLookup@e5c71ff23e381.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "S3ScanBenchmark.hardwoodFixedSizeBloomLookup@ed720ee3e8431@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodFixedSizeBloomLookup@ed720ee3e8431.csv"
@@ -600,9 +612,33 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "S3ScanBenchmark.hardwoodLargeBloomLookup@eceee53167433@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodLargeBloomLookup@eceee53167433.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "S3ScanBenchmark.hardwoodMultiFileScan@e5714553b017d@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodMultiFileScan@e5714553b017d.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "S3ScanBenchmark.hardwoodMultiFileScan@ea1d7d23c19ad@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodMultiFileScan@ea1d7d23c19ad.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
@@ -624,6 +660,18 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "S3ScanBenchmark.hardwoodProjectedScan@eedf9dc76f589@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodProjectedScan@eedf9dc76f589.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@e2acc55cd6201@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodRemoteBesideWideRemote@e2acc55cd6201.csv"
@@ -636,9 +684,33 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "S3ScanBenchmark.hardwoodRemoteBesideWideRemote@ee85de7b6f91d@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodRemoteBesideWideRemote@ee85de7b6f91d.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
   "S3ScanBenchmark.hardwoodWideFilteredScan@e360bc0b8e09d@md02f92f9f202":
     type: csv
     file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodWideFilteredScan@e360bc0b8e09d.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
+      alloc_bytes:
+        direction: -1
+  "S3ScanBenchmark.hardwoodWideFilteredScan@ebed6fdee3349@md02f92f9f202":
+    type: csv
+    file: "series/md02f92f9f202/S3ScanBenchmark/hardwoodWideFilteredScan@ebed6fdee3349.csv"
     time_column: time
     attributes: [commit, version]
     metrics:
