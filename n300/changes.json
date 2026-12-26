@@ -4118,6 +4118,7 @@
     "file": "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e9b67ac007826.csv",
     "found": "2026-12-26",
     "id": "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e9b67ac007826@md02f92f9f202@regression@8963629ad",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2357",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -4167,6 +4168,7 @@
     "file": "series/md02f92f9f202/FloatEncodingBenchmark/hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@e6830ff921114.csv",
     "found": "2026-12-26",
     "id": "FloatEncodingBenchmark.hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@e6830ff921114@md02f92f9f202@regression@8963629ad",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2358",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
