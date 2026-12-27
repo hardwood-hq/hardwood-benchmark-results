@@ -4224,6 +4224,7 @@
     "file": "series/md02f92f9f202/BloomFilterBenchmark/hardwoodBloom[absent]@e2748e4929223.csv",
     "found": "2026-12-27",
     "id": "BloomFilterBenchmark.hardwoodBloom[absent]@e2748e4929223@md02f92f9f202@regression@02f634a23",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2364",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
