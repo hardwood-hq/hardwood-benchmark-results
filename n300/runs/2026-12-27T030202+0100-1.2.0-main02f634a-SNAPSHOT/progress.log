@@ -1,0 +1,37 @@
+gate filter: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  filter  exit 0  462s
+gate bloom: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  bloom  exit 0  105s
+gate window: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  window  exit 0  106s
+gate scattered: passed before for these sources (1.2.0-main495da97-SNAPSHOT 2026-12-24)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  scattered  exit 0  78s
+gate dictfilter: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  dictfilter  exit 0  125s
+gate 1brc: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  1brc  exit 0  231s
+gate binary: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  binary  exit 0  115s
+gate nullable: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  nullable  exit 0  137s
+gate mixed: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  mixed  exit 0  398s
+gate nested: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  nested  exit 0  162s
+gate nested-columns: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  nested-columns  exit 0  123s
+gate flat: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  flat  exit 0  358s
+gate narrow: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  narrow  exit 0  146s
+gate wide: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  wide  exit 0  73s
+gate fixedlist: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  fixedlist  exit 0  99s
+gate write: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  write  exit 0  188s
+gate encodings: passed before for these sources (1.1.0-main6649816-SNAPSHOT 2026-12-22)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  encodings  exit 0  278s
+gate s3: passed before for these sources (1.2.0-mained34e98-SNAPSHOT 2026-12-25)
+round 1/1  1.2.0-main02f634a-SNAPSHOT  s3  exit 0  352s
+total 3538s

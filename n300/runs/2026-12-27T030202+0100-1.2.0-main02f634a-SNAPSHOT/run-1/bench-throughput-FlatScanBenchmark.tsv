@@ -1,0 +1,4 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	FlatScanBenchmark	columnarDrain	132.372	26.253	446.9
+unpinned	FlatScanBenchmark	hardwoodColumnar	256.669	13.540	230.5
+unpinned	FlatScanBenchmark	hardwoodRowReaderIndexed	396.949	8.755	149.0
