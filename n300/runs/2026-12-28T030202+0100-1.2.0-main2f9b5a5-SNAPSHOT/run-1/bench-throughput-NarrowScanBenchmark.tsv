@@ -1,0 +1,3 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	NarrowScanBenchmark	hardwoodColumnar	95.012	114.776	1591.9
+unpinned	NarrowScanBenchmark	hardwoodRowReaderIndexed	172.645	63.165	876.1
