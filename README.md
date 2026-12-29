@@ -47,9 +47,13 @@ side-by-side run, on one kernel, does not reproduce.
 | `jit_ms`, `gc_ms` | the JIT compiler's and the collector's share of it | |
 | `alloc_bytes` | bytes allocated per operation by every thread | yes |
 | `caller_ms` | the CPU time per operation of the threads calling the benchmark method, JMH's workers, the median over every fork's measurement iterations | |
+| `tests` | the number of tests in the reports of Hardwood's build; empty for a benchmark | |
 | `live_bytes` | the heap-after-collection peak, the most heap in use right after a collection, over every measurement iteration: live data plus objects promoted and not yet reclaimed, so it moves with when collections fall | |
 
-Each is better lower. A column added later is empty in older rows; `schema` gives the row's
+`HardwoodBuild` is no benchmark but Hardwood's own build, tests included: its wall and CPU time are per build,
+each of its forks is one build, and the columns of the JVM's metrics are empty.
+
+Each but `tests` is better lower. A column added later is empty in older rows; `schema` gives the row's
 layout.
 
 ## Analysing
