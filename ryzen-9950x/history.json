@@ -2470,7 +2470,7 @@
       "version": "1.2.0-main8963629-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-29T02:52:39Z",
+  "generated": "2026-12-29T15:12:59Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
@@ -4947,6 +4947,15 @@
       "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodWrite[ZSTD][BYTE_STREAM_SPLIT]@ef2970f5ab64a.csv",
       "machine": "mecc9f7d072ac",
       "script": "encodings",
+      "unsettled": null
+    },
+    {
+      "benchmark": "HardwoodBuild",
+      "contender": "verify",
+      "epoch": "e1c3cfd2467d2",
+      "file": "series/mecc9f7d072ac/HardwoodBuild/verify@e1c3cfd2467d2.csv",
+      "machine": "mecc9f7d072ac",
+      "script": "build",
       "unsettled": null
     },
     {

@@ -264,6 +264,16 @@ tests:
         direction: -1
       alloc_bytes:
         direction: -1
+  "HardwoodBuild.verify@e1c3cfd2467d2@mecc9f7d072ac":
+    type: csv
+    file: "series/mecc9f7d072ac/HardwoodBuild/verify@e1c3cfd2467d2.csv"
+    time_column: time
+    attributes: [commit, version]
+    metrics:
+      wall_ms:
+        direction: -1
+      cpu_ms:
+        direction: -1
   "MixedReadBenchmark.hardwoodColumnIdCity@e9af79f435686@mecc9f7d072ac":
     type: csv
     file: "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdCity@e9af79f435686.csv"
