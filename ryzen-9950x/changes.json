@@ -2790,6 +2790,7 @@
     "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e9b67ac007826.csv",
     "found": "2026-12-30",
     "id": "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e9b67ac007826@mecc9f7d072ac@regression@8963629ad",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2402",
     "kind": "regression",
     "machine": "mecc9f7d072ac",
     "metrics": {
