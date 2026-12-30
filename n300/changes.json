@@ -4342,6 +4342,7 @@
     "file": "series/md02f92f9f202/FilterBenchmark/hardwoodRowReader[selective]@e77f7d13d9411.csv",
     "found": "2026-12-30",
     "id": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202@regression@0ad7de0c6",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2403",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
