@@ -2485,6 +2485,7 @@
       "file": "series/mecc9f7d072ac/FloatEncodingBenchmark/hardwoodWrite[ZSTD][ALP]@e9b67ac007826.csv",
       "found": "2026-12-30",
       "id": "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e9b67ac007826@mecc9f7d072ac@regression@8963629ad",
+      "issue": "https://github.com/hardwood-hq/hardwood/issues/2402",
       "kind": "regression",
       "machine": "mecc9f7d072ac",
       "metrics": {
@@ -2525,7 +2526,7 @@
       "version": "1.2.0-main8963629-SNAPSHOT"
     }
   ],
-  "generated": "2026-12-30T03:11:31Z",
+  "generated": "2026-12-30T03:16:47Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
