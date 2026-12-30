@@ -19,15 +19,15 @@
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 1639.105263,
+        "after": 1638.564103,
         "before": 2059.996667,
-        "percent": -20.43,
+        "percent": -20.46,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 219.281842,
+        "after": 219.203359,
         "before": 447.578,
-        "percent": -51.01,
+        "percent": -51.02,
         "pvalue": 0.0
       }
     },
@@ -50,9 +50,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 387721969.69697,
+        "after": 387729470.588235,
         "before": 379549400.0,
-        "percent": 2.15,
+        "percent": 2.16,
         "pvalue": 0.0
       }
     },
@@ -81,9 +81,9 @@
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 1001.487026,
+        "after": 1001.124641,
         "before": 949.218667,
-        "percent": 5.51,
+        "percent": 5.47,
         "pvalue": 0.0
       }
     },
@@ -106,7 +106,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 805271090.909091,
+        "after": 805285441.176471,
         "before": 797244000.0,
         "percent": 1.01,
         "pvalue": 0.0
@@ -168,7 +168,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 12606623.076923,
+        "after": 12594027.5,
         "before": 432697000.0,
         "percent": -97.09,
         "pvalue": 0.0
@@ -205,15 +205,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 52.424024,
+        "after": 52.421059,
         "before": 63.025117,
-        "percent": -16.82,
+        "percent": -16.83,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 10.080158,
+        "after": 10.082912,
         "before": 32.1662,
-        "percent": -68.66,
+        "percent": -68.65,
         "pvalue": 0.0
       }
     },
@@ -236,9 +236,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 144.218765,
+        "after": 144.0268,
         "before": 1240.0,
-        "percent": -88.37,
+        "percent": -88.38,
         "pvalue": 0.0
       }
     },
@@ -261,7 +261,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 17.606574,
+        "after": 17.60321,
         "before": 48.958667,
         "percent": -64.04,
         "pvalue": 0.0
@@ -311,15 +311,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 6275117.575758,
+        "after": 6273892.647059,
         "before": 11032285.0,
-        "percent": -43.12,
-        "pvalue": 4.7e-05
+        "percent": -43.13,
+        "pvalue": 3.6e-05
       },
       "cpu_ms": {
-        "after": 20.609833,
+        "after": 20.636291,
         "before": 24.046913,
-        "percent": -14.29,
+        "percent": -14.18,
         "pvalue": 0.0
       }
     },
@@ -373,7 +373,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 31034833.333333,
+        "after": 31034776.470588,
         "before": 34216960.0,
         "percent": -9.3,
         "pvalue": 0.0
@@ -590,9 +590,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 575779473.684211,
+        "after": 575584487.179487,
         "before": 1350970000.0,
-        "percent": -57.38,
+        "percent": -57.39,
         "pvalue": 0.0
       }
     },
@@ -615,9 +615,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 646394763.157895,
+        "after": 646195461.538462,
         "before": 1420453333.333333,
-        "percent": -54.49,
+        "percent": -54.51,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -646,9 +646,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 1060.590909,
+        "after": 1060.5,
         "before": 1828.75,
-        "percent": -42.0,
+        "percent": -42.01,
         "pvalue": 0.0
       }
     },
@@ -671,9 +671,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 315182250.0,
+        "after": 314923513.513514,
         "before": 833253666.666667,
-        "percent": -62.17,
+        "percent": -62.21,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -702,10 +702,10 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 1132.043226,
+        "after": 1130.833437,
         "before": 1894.37625,
-        "percent": -40.24,
-        "pvalue": 1e-06
+        "percent": -40.31,
+        "pvalue": 0.0
       }
     },
     "script": "flat",
@@ -932,21 +932,21 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 281625151.515152,
+        "after": 281629882.352941,
         "before": 341746500.0,
         "percent": -17.59,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 537.945394,
+        "after": 538.032559,
         "before": 975.656857,
-        "percent": -44.86,
+        "percent": -44.85,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 93.283736,
+        "after": 93.274068,
         "before": 149.524857,
-        "percent": -37.61,
+        "percent": -37.62,
         "pvalue": 0.0
       }
     },
@@ -994,21 +994,21 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 84465500.0,
+        "after": 84464517.647059,
         "before": 143939000.0,
         "percent": -41.32,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 571.818182,
+        "after": 571.960794,
         "before": 870.437375,
-        "percent": -34.31,
+        "percent": -34.29,
         "pvalue": 1e-06
       },
       "wall_ms": {
-        "after": 170.147303,
+        "after": 170.208618,
         "before": 203.264375,
-        "percent": -16.29,
+        "percent": -16.26,
         "pvalue": 0.0
       }
     },
@@ -1031,15 +1031,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 6624659729.72973,
+        "after": 6623491578.947369,
         "before": 24225200000.0,
-        "percent": -72.65,
+        "percent": -72.66,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 19219.459459,
+        "after": 19200.789474,
         "before": 49376.666667,
-        "percent": -61.08,
+        "percent": -61.11,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -1074,7 +1074,7 @@
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 1314.270833,
+        "after": 1314.175135,
         "before": 1445.78,
         "percent": -9.1,
         "pvalue": 0.0
@@ -1099,15 +1099,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 1221770967.741935,
+        "after": 1221769062.5,
         "before": 1236940000.0,
         "percent": -1.23,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 2522.258065,
+        "after": 2521.328125,
         "before": 3103.75,
-        "percent": -18.74,
+        "percent": -18.77,
         "pvalue": 0.0
       }
     },
@@ -1167,21 +1167,21 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 1226554137.931035,
+        "after": 1226548333.333333,
         "before": 1242920000.0,
         "percent": -1.32,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 3594.282069,
+        "after": 3593.715,
         "before": 4142.0,
-        "percent": -13.22,
+        "percent": -13.24,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 494.534103,
+        "after": 494.487567,
         "before": 544.577333,
-        "percent": -9.19,
+        "percent": -9.2,
         "pvalue": 0.0
       }
     },
@@ -1608,9 +1608,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 87.776119,
+        "after": 87.802212,
         "before": 99.67865,
-        "percent": -11.94,
+        "percent": -11.91,
         "pvalue": 0.0
       }
     },
@@ -1831,9 +1831,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 6.054095,
+        "after": 6.060075,
         "before": 6.685173,
-        "percent": -9.44,
+        "percent": -9.35,
         "pvalue": 0.0
       }
     },
@@ -1881,16 +1881,16 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 22986825.0,
+        "after": 22985031.034483,
         "before": 26279220.0,
-        "percent": -12.53,
-        "pvalue": 1.6e-05
+        "percent": -12.54,
+        "pvalue": 1.1e-05
       },
       "wall_ms": {
-        "after": 27.655064,
+        "after": 27.676997,
         "before": 30.74396,
-        "percent": -10.05,
-        "pvalue": 5e-06
+        "percent": -9.98,
+        "pvalue": 4e-06
       }
     },
     "script": "window",
@@ -1968,21 +1968,21 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 40990.929412,
+        "after": 40972.325714,
         "before": 23102.94,
-        "percent": 77.43,
+        "percent": 77.35,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 0.632142,
+        "after": 0.632023,
         "before": 0.46264,
-        "percent": 36.64,
+        "percent": 36.61,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 0.401627,
+        "after": 0.401568,
         "before": 0.293748,
-        "percent": 36.73,
+        "percent": 36.7,
         "pvalue": 0.0
       }
     },
@@ -2098,13 +2098,13 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 34472418.181818,
+        "after": 34470502.941176,
         "before": 323026466.666667,
         "percent": -89.33,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 43.210779,
+        "after": 43.191635,
         "before": 510.088367,
         "percent": -91.53,
         "pvalue": 0.0
@@ -2129,9 +2129,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 88.204931,
+        "after": 88.202393,
         "before": 385.588,
-        "percent": -77.12,
+        "percent": -77.13,
         "pvalue": 0.0
       }
     },
@@ -2154,9 +2154,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 5616206.363636,
+        "after": 5614575.588235,
         "before": 7749732.0,
-        "percent": -27.53,
+        "percent": -27.55,
         "pvalue": 0.0
       }
     },
@@ -2516,9 +2516,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 893.149333,
+        "after": 892.468471,
         "before": 1670.62125,
-        "percent": -46.54,
+        "percent": -46.58,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -2578,15 +2578,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 98.54297,
+        "after": 98.665257,
         "before": 104.240692,
-        "percent": -5.47,
+        "percent": -5.35,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 36.89286,
+        "after": 36.92109,
         "before": 38.971753,
-        "percent": -5.33,
+        "percent": -5.26,
         "pvalue": 0.0
       }
     },
@@ -2739,15 +2739,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 31534666.666667,
+        "after": 31503850.0,
         "before": 138941000.0,
-        "percent": -77.3,
+        "percent": -77.33,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 98.031995,
+        "after": 97.9531,
         "before": 251.481333,
-        "percent": -61.02,
+        "percent": -61.05,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -2826,9 +2826,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 31882009.52381,
+        "after": 31849868.181818,
         "before": 138907000.0,
-        "percent": -77.05,
+        "percent": -77.07,
         "pvalue": 0.0
       }
     },
@@ -2851,9 +2851,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 36.552632,
+        "after": 36.575345,
         "before": 51.18085,
-        "percent": -28.58,
+        "percent": -28.54,
         "pvalue": 0.0
       }
     },
@@ -2876,19 +2876,19 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 86974031.578947,
+        "after": 86929085.0,
         "before": 265158000.0,
-        "percent": -67.2,
+        "percent": -67.22,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 204.784632,
+        "after": 204.59085,
         "before": 464.137,
-        "percent": -55.88,
+        "percent": -55.92,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 97.486216,
+        "after": 97.476855,
         "before": 163.119333,
         "percent": -40.24,
         "pvalue": 0.0
@@ -2944,21 +2944,21 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 106190222.222222,
+        "after": 106152736.842105,
         "before": 107771000.0,
-        "percent": -1.47,
-        "pvalue": 1.3e-05
+        "percent": -1.5,
+        "pvalue": 1.2e-05
       },
       "cpu_ms": {
-        "after": 166.244833,
+        "after": 166.192474,
         "before": 227.059667,
-        "percent": -26.78,
+        "percent": -26.81,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 25.710794,
+        "after": 25.699495,
         "before": 32.856333,
-        "percent": -21.75,
+        "percent": -21.78,
         "pvalue": 0.0
       }
     },
@@ -2981,15 +2981,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 90.846947,
+        "after": 90.8246,
         "before": 183.4,
-        "percent": -50.47,
+        "percent": -50.48,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 40.337958,
+        "after": 40.389145,
         "before": 79.06692,
-        "percent": -48.98,
+        "percent": -48.92,
         "pvalue": 0.0
       }
     },
@@ -3337,9 +3337,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 4.738081,
+        "after": 4.738542,
         "before": 5.563118,
-        "percent": -14.83,
+        "percent": -14.82,
         "pvalue": 0.0
       }
     },
@@ -3362,9 +3362,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 123812000.0,
+        "after": 123463736.842105,
         "before": 340498600.0,
-        "percent": -63.64,
+        "percent": -63.74,
         "pvalue": 0.0
       }
     },
@@ -3412,15 +3412,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 184.535737,
+        "after": 183.83835,
         "before": 507.3035,
-        "percent": -63.62,
+        "percent": -63.76,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 63.042684,
+        "after": 62.873415,
         "before": 235.45375,
-        "percent": -73.23,
+        "percent": -73.3,
         "pvalue": 0.0
       }
     },
@@ -3443,22 +3443,22 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 86990842.105263,
+        "after": 86927750.0,
         "before": 265222500.0,
-        "percent": -67.2,
+        "percent": -67.22,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 237.5,
+        "after": 237.1875,
         "before": 445.119,
-        "percent": -46.64,
+        "percent": -46.71,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 132.894158,
+        "after": 132.82065,
         "before": 194.0885,
-        "percent": -31.53,
-        "pvalue": 9.9e-05
+        "percent": -31.57,
+        "pvalue": 6.3e-05
       }
     },
     "script": "mixed",
@@ -3480,15 +3480,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 332463500.0,
+        "after": 330890947.368421,
         "before": 835763666.666667,
-        "percent": -60.22,
+        "percent": -60.41,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 876.111056,
+        "after": 875.614,
         "before": 1673.333333,
-        "percent": -47.64,
+        "percent": -47.67,
         "pvalue": 0.0
       }
     },
@@ -3511,9 +3511,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 276958500.0,
+        "after": 275375052.631579,
         "before": 769483000.0,
-        "percent": -64.01,
+        "percent": -64.21,
         "pvalue": 0.0
       },
       "cpu_ms": {
@@ -3542,9 +3542,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 254.012857,
+        "after": 254.1548,
         "before": 275.374375,
-        "percent": -7.76,
+        "percent": -7.71,
         "pvalue": 0.0
       }
     },
@@ -3567,9 +3567,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 388.761692,
+        "after": 388.332714,
         "before": 430.097391,
-        "percent": -9.61,
+        "percent": -9.71,
         "pvalue": 0.0
       }
     },
@@ -3723,9 +3723,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 2501.59,
+        "after": 2502.166923,
         "before": 2765.3476,
-        "percent": -9.54,
+        "percent": -9.52,
         "pvalue": 0.0
       }
     },
@@ -3773,9 +3773,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 132.538067,
+        "after": 132.472688,
         "before": 144.293889,
-        "percent": -8.15,
+        "percent": -8.19,
         "pvalue": 0.0
       }
     },
@@ -3798,7 +3798,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 373.488125,
+        "after": 373.496222,
         "before": 391.329667,
         "percent": -4.56,
         "pvalue": 0.0
@@ -3848,9 +3848,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 83943837.5,
+        "after": 83964600.0,
         "before": 85382033.333333,
-        "percent": -1.68,
+        "percent": -1.66,
         "pvalue": 0.0
       }
     },
@@ -3923,16 +3923,16 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 36866416.666667,
+        "after": 36884771.428571,
         "before": 46357550.0,
-        "percent": -20.47,
+        "percent": -20.43,
         "pvalue": 0.0
       },
       "wall_ms": {
-        "after": 18.9661,
+        "after": 18.9675,
         "before": 19.6177,
-        "percent": -3.32,
-        "pvalue": 8e-06
+        "percent": -3.31,
+        "pvalue": 1e-06
       }
     },
     "script": "mixed",
@@ -3954,9 +3954,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 1178.4375,
+        "after": 1178.611111,
         "before": 1257.5,
-        "percent": -6.29,
+        "percent": -6.27,
         "pvalue": 0.0
       },
       "wall_ms": {
@@ -4022,22 +4022,22 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 28545500.0,
+        "after": 28559214.285714,
         "before": 297945750.0,
-        "percent": -90.42,
+        "percent": -90.41,
         "pvalue": 0.0
       },
       "cpu_ms": {
-        "after": 945.5555,
+        "after": 943.015857,
         "before": 1032.5,
-        "percent": -8.42,
-        "pvalue": 3e-06
+        "percent": -8.67,
+        "pvalue": 1e-06
       },
       "wall_ms": {
-        "after": 124.4875,
+        "after": 124.136429,
         "before": 136.9015,
-        "percent": -9.07,
-        "pvalue": 4e-06
+        "percent": -9.32,
+        "pvalue": 1e-06
       }
     },
     "script": "scattered",
@@ -4059,10 +4059,10 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 186.655667,
+        "after": 186.389571,
         "before": 196.63375,
-        "percent": -5.07,
-        "pvalue": 1e-06
+        "percent": -5.21,
+        "pvalue": 0.0
       }
     },
     "script": "encodings",
@@ -4084,15 +4084,15 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "cpu_ms": {
-        "after": 790.0,
+        "after": 787.142857,
         "before": 896.388917,
-        "percent": -11.87,
-        "pvalue": 0.000458
+        "percent": -12.19,
+        "pvalue": 0.000146
       },
       "wall_ms": {
-        "after": 334.201667,
+        "after": 333.786,
         "before": 392.3765,
-        "percent": -14.83,
+        "percent": -14.93,
         "pvalue": 0.0
       }
     },
@@ -4141,7 +4141,7 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 79249550.0,
+        "after": 79252440.0,
         "before": 77920780.0,
         "percent": 1.71,
         "pvalue": 0.0
@@ -4191,9 +4191,9 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 187536500.0,
+        "after": 187567600.0,
         "before": 179072900.0,
-        "percent": 4.73,
+        "percent": 4.74,
         "pvalue": 0.0
       }
     },
@@ -4290,16 +4290,16 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "alloc_bytes": {
-        "after": 139665500.0,
+        "after": 139659400.0,
         "before": 138263428.571429,
         "percent": 1.01,
-        "pvalue": 0.00032
+        "pvalue": 8.6e-05
       },
       "wall_ms": {
-        "after": 250.921,
+        "after": 251.029,
         "before": 261.1815,
-        "percent": -3.93,
-        "pvalue": 3.9e-05
+        "percent": -3.89,
+        "pvalue": 7e-06
       }
     },
     "script": "write",
@@ -4321,15 +4321,64 @@
     "machine": "md02f92f9f202",
     "metrics": {
       "wall_ms": {
-        "after": 223.84375,
+        "after": 223.8664,
         "before": 231.527,
-        "percent": -3.32,
-        "pvalue": 1.4e-05
+        "percent": -3.31,
+        "pvalue": 2e-06
       }
     },
     "script": "write",
     "status": "improvement",
     "test": "WriteBenchmark.hardwoodRow[ZSTD]@e8ac69f6bae14@md02f92f9f202",
     "version": "1.2.0-main8963629-SNAPSHOT"
+  },
+  {
+    "before_commit": "4a0a5b08db7d852b24bfd71b738f14936f100a62",
+    "before_version": "1.2.0-main4a0a5b0-SNAPSHOT",
+    "benchmark": "FilterBenchmark",
+    "commit": "0ad7de0c65203c443c4cc334d83c983244b5ab9f",
+    "contender": "hardwoodRowReader[selective]",
+    "epoch": "e77f7d13d9411",
+    "file": "series/md02f92f9f202/FilterBenchmark/hardwoodRowReader[selective]@e77f7d13d9411.csv",
+    "found": "2026-12-30",
+    "id": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202@regression@0ad7de0c6",
+    "kind": "regression",
+    "machine": "md02f92f9f202",
+    "metrics": {
+      "cpu_ms": {
+        "after": 22.795,
+        "before": 20.179982,
+        "percent": 12.96,
+        "pvalue": 0.0
+      }
+    },
+    "script": "filter",
+    "side_by_side": {
+      "date": "2026-12-30",
+      "metrics": {
+        "cpu_ms": {
+          "after_forks": [
+            25.4652,
+            23.993,
+            23.6461,
+            24.2889,
+            23.1141,
+            20.5389
+          ],
+          "before_forks": [
+            20.0636,
+            19.5166,
+            20.2303,
+            19.4772,
+            19.4185,
+            20.2735
+          ],
+          "percent": 20.36
+        }
+      }
+    },
+    "status": "regression",
+    "test": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202",
+    "version": "1.2.0-main0ad7de0-SNAPSHOT"
   }
 ]
