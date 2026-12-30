@@ -1,0 +1,3 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	OneBrcBenchmark	hardwoodColumnIds	279.438	357.861	871.7
+unpinned	OneBrcBenchmark	hardwoodColumnSplits	83.772	1193.717	2907.9
