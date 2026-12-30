@@ -2829,5 +2829,36 @@
     "status": "regression",
     "test": "FloatEncodingBenchmark.hardwoodWrite[ZSTD][ALP]@e9b67ac007826@mecc9f7d072ac",
     "version": "1.2.0-main8963629-SNAPSHOT"
+  },
+  {
+    "before_commit": "02f634a235a9f6d71018fac84c067b51e80ae5a8",
+    "before_version": "1.2.0-main02f634a-SNAPSHOT",
+    "benchmark": "HardwoodBuild",
+    "commit": "2f9b5a58e23d4e474bc152e5021cfe641426a9d6",
+    "contender": "verify",
+    "epoch": "e1c3cfd2467d2",
+    "file": "series/mecc9f7d072ac/HardwoodBuild/verify@e1c3cfd2467d2.csv",
+    "found": "2026-12-30",
+    "id": "HardwoodBuild.verify@e1c3cfd2467d2@mecc9f7d072ac@improvement@2f9b5a58e",
+    "kind": "improvement",
+    "machine": "mecc9f7d072ac",
+    "metrics": {
+      "cpu_ms": {
+        "after": 419338.666667,
+        "before": 641467.833333,
+        "percent": -34.63,
+        "pvalue": 0.0
+      },
+      "wall_ms": {
+        "after": 44981.666667,
+        "before": 76237.0375,
+        "percent": -41.0,
+        "pvalue": 0.0
+      }
+    },
+    "script": "build",
+    "status": "improvement",
+    "test": "HardwoodBuild.verify@e1c3cfd2467d2@mecc9f7d072ac",
+    "version": "1.2.0-main2f9b5a5-SNAPSHOT"
   }
 ]
