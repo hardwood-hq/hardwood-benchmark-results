@@ -3227,6 +3227,7 @@
     "file": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdTagsFiltered@e8e5cdbd81369.csv",
     "found": "2026-12-30",
     "id": "MixedReadBenchmark.hardwoodColumnIdTagsFiltered@e8e5cdbd81369@mecc9f7d072ac@unstable@2026-12-30",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2420",
     "kind": "unstable",
     "machine": "mecc9f7d072ac",
     "metrics": {},
