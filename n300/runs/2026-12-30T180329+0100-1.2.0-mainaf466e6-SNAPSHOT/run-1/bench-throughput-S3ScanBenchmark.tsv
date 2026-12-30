@@ -1,0 +1,7 @@
+pass	benchmark	contender	ms_per_op	m_rows_per_s	mb_per_s
+unpinned	S3ScanBenchmark	hardwoodFixedSizeBloomLookup	286.619	-	-
+unpinned	S3ScanBenchmark	hardwoodLargeBloomLookup	95.664	-	-
+unpinned	S3ScanBenchmark	hardwoodMultiFileScan	365.286	-	-
+unpinned	S3ScanBenchmark	hardwoodProjectedScan	154.157	-	-
+unpinned	S3ScanBenchmark	hardwoodRemoteBesideWideRemote	199.461	-	-
+unpinned	S3ScanBenchmark	hardwoodWideFilteredScan	270.982	-	-
