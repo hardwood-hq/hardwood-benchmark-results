@@ -4630,6 +4630,7 @@
     "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodLargeBloomLookup@eceee53167433.csv",
     "found": "2026-12-31",
     "id": "S3ScanBenchmark.hardwoodLargeBloomLookup@eceee53167433@md02f92f9f202@regression@c56e692d6",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2441",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -4679,6 +4680,7 @@
     "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodProjectedScan@eedf9dc76f589.csv",
     "found": "2026-12-31",
     "id": "S3ScanBenchmark.hardwoodProjectedScan@eedf9dc76f589@md02f92f9f202@regression@7aafb950c",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2442",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
