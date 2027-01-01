@@ -3106,7 +3106,7 @@
       "version": "1.2.0-mainaf466e6-SNAPSHOT"
     }
   ],
-  "generated": "2027-01-01T02:55:21Z",
+  "generated": "2027-01-01T10:55:44Z",
   "machine_epochs": {
     "mecc9f7d072ac": {
       "boost": "0",
@@ -5959,6 +5959,7 @@
       "contender": "hardwoodColumnIdTagsFiltered",
       "epoch": "e8e5cdbd81369",
       "file": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdTagsFiltered@e8e5cdbd81369.csv",
+      "instability": "bimodal",
       "machine": "mecc9f7d072ac",
       "script": "mixed",
       "unsettled": "series/mecc9f7d072ac/MixedReadBenchmark/hardwoodColumnIdTagsFiltered@e8e5cdbd81369.unsettled.csv",
