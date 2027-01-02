@@ -4767,6 +4767,7 @@
     "file": "series/md02f92f9f202/BinaryScanBenchmark/hardwoodColumnViews@eb1c73184fd44.csv",
     "found": "2027-01-02",
     "id": "BinaryScanBenchmark.hardwoodColumnViews@eb1c73184fd44@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2484",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -4866,6 +4867,7 @@
     "file": "series/md02f92f9f202/BinaryScanBenchmark/hardwoodRowStrings@ea88286eb648d.csv",
     "found": "2027-01-02",
     "id": "BinaryScanBenchmark.hardwoodRowStrings@ea88286eb648d@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2485",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -4915,6 +4917,7 @@
     "file": "series/md02f92f9f202/FilterBenchmark/hardwoodDefault[matchAll]@e5960e43329b5.csv",
     "found": "2027-01-02",
     "id": "FilterBenchmark.hardwoodDefault[matchAll]@e5960e43329b5@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2486",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -4989,6 +4992,7 @@
     "file": "series/md02f92f9f202/FilterBenchmark/hardwoodDefault[selective]@ef273ed95e67f.csv",
     "found": "2027-01-02",
     "id": "FilterBenchmark.hardwoodDefault[selective]@ef273ed95e67f@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2487",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5044,6 +5048,7 @@
     "file": "series/md02f92f9f202/FilterBenchmark/hardwoodRowReader[matchAll]@e2070af4af58a.csv",
     "found": "2027-01-02",
     "id": "FilterBenchmark.hardwoodRowReader[matchAll]@e2070af4af58a@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2488",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5118,6 +5123,7 @@
     "file": "series/md02f92f9f202/FilterBenchmark/hardwoodRowReader[selective]@e77f7d13d9411.csv",
     "found": "2027-01-02",
     "id": "FilterBenchmark.hardwoodRowReader[selective]@e77f7d13d9411@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2489",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5248,6 +5254,7 @@
     "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdCity@e9af79f435686.csv",
     "found": "2027-01-02",
     "id": "MixedReadBenchmark.hardwoodColumnIdCity@e9af79f435686@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2490",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5297,6 +5304,7 @@
     "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodColumnIdCityFiltered@ec356e1e99e88.csv",
     "found": "2027-01-02",
     "id": "MixedReadBenchmark.hardwoodColumnIdCityFiltered@ec356e1e99e88@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2491",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5346,6 +5354,7 @@
     "file": "series/md02f92f9f202/MixedReadBenchmark/hardwoodRowIdCityFiltered@e16f786cc925f.csv",
     "found": "2027-01-02",
     "id": "MixedReadBenchmark.hardwoodRowIdCityFiltered@e16f786cc925f@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2492",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5395,6 +5404,7 @@
     "file": "series/md02f92f9f202/NarrowScanBenchmark/hardwoodColumnar@e044f18199212.csv",
     "found": "2027-01-02",
     "id": "NarrowScanBenchmark.hardwoodColumnar@e044f18199212@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2493",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5494,6 +5504,7 @@
     "file": "series/md02f92f9f202/NullableScanBenchmark/hardwoodColumns[10]@e61daa98c1bb7.csv",
     "found": "2027-01-02",
     "id": "NullableScanBenchmark.hardwoodColumns[10]@e61daa98c1bb7@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2494",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5543,6 +5554,7 @@
     "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodMultiFileScan@ea1d7d23c19ad.csv",
     "found": "2027-01-02",
     "id": "S3ScanBenchmark.hardwoodMultiFileScan@ea1d7d23c19ad@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2495",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5592,6 +5604,7 @@
     "file": "series/md02f92f9f202/S3ScanBenchmark/hardwoodProjectedScan@eedf9dc76f589.csv",
     "found": "2027-01-02",
     "id": "S3ScanBenchmark.hardwoodProjectedScan@eedf9dc76f589@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2496",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5654,6 +5667,7 @@
     "file": "series/md02f92f9f202/TimeWindowBenchmark/hardwoodColumnFiltered[last25pct]@e3077579faf4f.csv",
     "found": "2027-01-02",
     "id": "TimeWindowBenchmark.hardwoodColumnFiltered[last25pct]@e3077579faf4f@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2497",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5685,6 +5699,7 @@
     "file": "series/md02f92f9f202/TimeWindowBenchmark/hardwoodRowFiltered[last25pct]@e8328799634e7.csv",
     "found": "2027-01-02",
     "id": "TimeWindowBenchmark.hardwoodRowFiltered[last25pct]@e8328799634e7@md02f92f9f202@regression@6380a5606",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2498",
     "kind": "regression",
     "machine": "md02f92f9f202",
     "metrics": {
@@ -5721,6 +5736,7 @@
     ],
     "found": "2027-01-02",
     "id": "OneBrcBenchmark.hardwoodColumnIds@e6b578946ef5d@md02f92f9f202@unstable@2026-12-31",
+    "issue": "https://github.com/hardwood-hq/hardwood/issues/2499",
     "kind": "unstable",
     "machine": "md02f92f9f202",
     "metrics": {},
