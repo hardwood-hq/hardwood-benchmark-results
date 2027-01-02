@@ -1,0 +1,38 @@
+gate filter: passed against 1.2.0-main6380a56-SNAPSHOT  23s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  filter  exit 0  400s
+gate bloom: passed against 1.2.0-main6380a56-SNAPSHOT  4s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  bloom  exit 0  101s
+gate window: passed against 1.2.0-main6380a56-SNAPSHOT  1s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  window  exit 0  99s
+gate scattered: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  scattered  exit 0  71s
+gate dictfilter: passed against 1.2.0-main6380a56-SNAPSHOT  3s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  dictfilter  exit 0  116s
+gate 1brc: passed against 1.2.0-main6380a56-SNAPSHOT  4s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  1brc  exit 0  218s
+gate binary: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  binary  exit 0  92s
+gate nullable: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  nullable  exit 0  129s
+gate mixed: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  mixed  exit 0  370s
+gate nested: passed against 1.2.0-main6380a56-SNAPSHOT  64s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  nested  exit 0  138s
+gate nested-columns: passed against 1.2.0-main6380a56-SNAPSHOT  63s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  nested-columns  exit 0  96s
+gate flat: passed against 1.2.0-main6380a56-SNAPSHOT  83s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  flat  exit 0  313s
+gate narrow: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  narrow  exit 0  133s
+gate wide: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  wide  exit 0  56s
+gate fixedlist: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  fixedlist  exit 0  92s
+gate write: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  write  exit 0  157s
+gate encodings: passed against 1.2.0-main6380a56-SNAPSHOT  2s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  encodings  exit 0  242s
+gate s3: passed against 1.2.0-main6380a56-SNAPSHOT  14s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  s3  exit 0  305s
+round 1/1  1.2.0-main6380a56-SNAPSHOT  build  exit 0  192s
+total 3599s
